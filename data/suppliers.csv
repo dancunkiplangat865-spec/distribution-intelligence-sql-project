@@ -1,0 +1,16 @@
+supplier_id,supplier_name,county,contact_person,supplier_category,average_lead_time_days,supplier_status
+SUP001,Kenya Bottlers Consolidated Ltd,Nairobi,Peter Mwangi,Bottler,5,Active
+SUP002,Mount Kenya Beverage Makers Ltd,Nyeri,Grace Wambui,Bottler,6,Active
+SUP003,Lakeside Juice Processors Ltd,Kisumu,Samuel Otieno,Juice Manufacturer,9,Active
+SUP004,Rift Valley Mineral Waters Ltd,Nakuru,Esther Chebet,Water Bottler,4,Active
+SUP005,Coastline Drinks Co Ltd,Mombasa,Hassan Abdalla,Bottler,8,Active
+SUP006,Savannah Energy Beverages Ltd,Kiambu,Brian Kamau,Energy Drink Maker,7,Active
+SUP007,Highlands Dairy Drinks Ltd,Uasin Gishu,Lydia Rotich,Dairy Beverage Maker,10,Active
+SUP008,Kisii Hills Fruit Juices Ltd,Kisii,Dennis Nyaboke,Juice Manufacturer,11,Active
+SUP009,Tea Valley Ready-to-Drink Ltd,Kericho,Joyce Kirui,RTD Tea Maker,12,Active
+SUP010,Machakos Glass & Bottling Ltd,Machakos,Joseph Musyoka,Packaging Supplier,14,Active
+SUP011,Equator Cola Distributors Ltd,Nairobi,Ann Njeri,Bottler,6,Active
+SUP012,Great Lakes Soda Works Ltd,Kisumu,Owino Ochieng,Soft Drink Manufacturer,9,Inactive
+SUP013,Coast Coconut Beverages Ltd,Mombasa,Fatuma Omar,Specialty Beverage,13,Active
+SUP014,Kenya Malt Beverage Ltd,Nairobi,Michael Kiprop,Malt Beverage,7,Suspended
+SUP015,Central Highlands Spring Water Ltd,Nyeri,Mary Wangari,Water Bottler,5,Active

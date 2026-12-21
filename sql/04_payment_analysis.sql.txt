@@ -1,0 +1,73 @@
+
+-- =====================================================
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 04_payment_analysis.sql
+-- PURPOSE: Analyse customer payments and outstanding
+--          balances to identify potential revenue leakage
+-- DATABASE: distribution_intelligence
+-- =====================================================
+
+-- BUSINESS QUESTION 1:
+-- How much money has been collected?
+
+SELECT
+    COUNT(*) AS total_payment_records,
+    SUM(amount_paid) AS total_amount_collected,
+    ROUND(AVG(amount_paid), 2) AS average_payment
+FROM payments
+WHERE payment_status = 'Completed';
+
+
+-- BUSINESS QUESTION 2:
+-- How much has each order paid compared with its value?
+
+SELECT
+    o.order_id,
+    o.net_amount AS order_value,
+    COALESCE(SUM(
+        CASE
+            WHEN p.payment_status = 'Completed'
+            THEN p.amount_paid
+            ELSE 0
+        END
+    ), 0) AS amount_paid,
+    o.net_amount - COALESCE(SUM(
+        CASE
+            WHEN p.payment_status = 'Completed'
+            THEN p.amount_paid
+            ELSE 0
+        END
+    ), 0) AS outstanding_balance
+FROM orders o
+LEFT JOIN payments p
+    ON o.order_id = p.order_id
+GROUP BY o.order_id, o.net_amount
+ORDER BY outstanding_balance DESC;
+
+
+-- BUSINESS QUESTION 3:
+-- Which customers have the highest outstanding balances?
+
+SELECT
+    c.customer_id,
+    c.customer_name,
+    COUNT(DISTINCT o.order_id) AS total_orders,
+    SUM(o.net_amount) AS total_order_value,
+    SUM(o.net_amount) -
+    COALESCE(SUM(
+        CASE
+            WHEN p.payment_status = 'Completed'
+            THEN p.amount_paid
+            ELSE 0
+        END
+    ), 0) AS outstanding_balance
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+LEFT JOIN payments p
+    ON o.order_id = p.order_id
+GROUP BY c.customer_id, c.customer_name
+ORDER BY outstanding_balance DESC;
+
+
+-- END OF PAYMENT ANALYSIS

@@ -1,0 +1,31 @@
+product_id,product_name,brand,category,package_size,unit_cost,selling_price,supplier_id,reorder_level,product_status
+PRD001,Cola 500ml PET,FizzKing,Carbonated Soft Drink,500ml,38,60,SUP011,240,Active
+PRD002,Cola 1L PET,FizzKing,Carbonated Soft Drink,1L,62,95,SUP011,200,Active
+PRD003,Cola 2L PET,FizzKing,Carbonated Soft Drink,2L,98,150,SUP011,150,Active
+PRD004,Lemon Lime 500ml PET,FizzKing,Carbonated Soft Drink,500ml,37,58,SUP011,200,Active
+PRD005,Orange Soda 500ml PET,Sunrise Fizz,Carbonated Soft Drink,500ml,36,55,SUP001,200,Active
+PRD006,Orange Soda 1L PET,Sunrise Fizz,Carbonated Soft Drink,1L,60,92,SUP001,160,Active
+PRD007,Ginger Ale 330ml Can,Jabali,Carbonated Soft Drink,330ml,45,70,SUP002,180,Active
+PRD008,Tonic Water 330ml Can,Jabali,Mixer,330ml,42,68,SUP002,120,Active
+PRD009,Soda Water 500ml PET,Clearspring,Mixer,500ml,30,50,SUP015,100,Active
+PRD010,Mineral Water 500ml,Kilele Spring,Bottled Water,500ml,14,25,SUP004,500,Active
+PRD011,Mineral Water 1.5L,Kilele Spring,Bottled Water,1.5L,28,45,SUP004,400,Active
+PRD012,Mineral Water 5L,Kilele Spring,Bottled Water,5L,85,130,SUP004,150,Active
+PRD013,Spring Water 500ml,Mlima Pure,Bottled Water,500ml,15,28,SUP015,450,Active
+PRD014,Spring Water 1.5L,Mlima Pure,Bottled Water,1.5L,30,48,SUP015,350,Active
+PRD015,Mango Juice 300ml,Tamu Fruits,Fruit Juice,300ml,32,55,SUP003,220,Active
+PRD016,Mango Juice 1L,Tamu Fruits,Fruit Juice,1L,78,125,SUP003,160,Active
+PRD017,Passion Juice 500ml,Tamu Fruits,Fruit Juice,500ml,40,68,SUP008,180,Active
+PRD018,Orange Juice 1L,Citrus Gold,Fruit Juice,1L,85,135,SUP008,150,Active
+PRD019,Pineapple Juice 1L,Citrus Gold,Fruit Juice,1L,82,130,SUP003,140,Active
+PRD020,Energy Drink 250ml Can,Thunderbolt,Energy Drink,250ml,65,110,SUP006,200,Active
+PRD021,Energy Drink 500ml PET,Thunderbolt,Energy Drink,500ml,95,150,SUP006,160,Active
+PRD022,Iced Tea Lemon 500ml,Chai Fresh,Ready-to-Drink Tea,500ml,38,64,SUP009,170,Active
+PRD023,Iced Tea Peach 500ml,Chai Fresh,Ready-to-Drink Tea,500ml,38,64,SUP009,150,Active
+PRD024,Flavoured Milk Chocolate 300ml,Maziwa Plus,Dairy Beverage,300ml,44,72,SUP007,130,Active
+PRD025,Flavoured Milk Vanilla 300ml,Maziwa Plus,Dairy Beverage,300ml,44,72,SUP007,110,Active
+PRD026,Coconut Water 330ml,Pwani Coco,Specialty Beverage,330ml,55,95,SUP013,100,Discontinued
+PRD027,Malt Drink 330ml Can,Nguvu Malt,Malt Beverage,330ml,50,80,SUP014,120,Active
+PRD028,Sparkling Apple 330ml,Jabali,Carbonated Soft Drink,330ml,44,72,SUP012,110,Active
+PRD029,Cola Zero 500ml PET,FizzKing,Carbonated Soft Drink,500ml,39,62,SUP011,150,Active
+PRD030,Hibiscus Cooler 500ml,Pwani Coco,Specialty Beverage,500ml,41,72,SUP013,90,Active

@@ -1,0 +1,78 @@
+
+-- =====================================================
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 02_data_quality_checks.sql
+-- PURPOSE: Validate database quality and relationships
+-- DATABASE: distribution_intelligence
+-- =====================================================
+
+-- 1. CHECK RECORD COUNTS IN ALL 11 TABLES
+
+SELECT 'suppliers' AS table_name, COUNT(*) AS total_records FROM suppliers
+UNION ALL
+SELECT 'customers', COUNT(*) FROM customers
+UNION ALL
+SELECT 'employees', COUNT(*) FROM employees
+UNION ALL
+SELECT 'vehicles', COUNT(*) FROM vehicles
+UNION ALL
+SELECT 'products', COUNT(*) FROM products
+UNION ALL
+SELECT 'orders', COUNT(*) FROM orders
+UNION ALL
+SELECT 'order_items', COUNT(*) FROM order_items
+UNION ALL
+SELECT 'payments', COUNT(*) FROM payments
+UNION ALL
+SELECT 'deliveries', COUNT(*) FROM deliveries
+UNION ALL
+SELECT 'inventory_movements', COUNT(*) FROM inventory_movements
+UNION ALL
+SELECT 'supplier_receipts', COUNT(*) FROM supplier_receipts;
+
+
+-- 2. CHECK ORDER ITEMS WITHOUT VALID ORDERS OR PRODUCTS
+
+SELECT COUNT(*) AS broken_order_items
+FROM order_items oi
+LEFT JOIN orders o ON oi.order_id = o.order_id
+LEFT JOIN products p ON oi.product_id = p.product_id
+WHERE o.order_id IS NULL
+   OR p.product_id IS NULL;
+
+
+-- 3. CHECK PAYMENTS WITHOUT VALID ORDERS
+
+SELECT COUNT(*) AS broken_payments
+FROM payments p
+LEFT JOIN orders o ON p.order_id = o.order_id
+WHERE o.order_id IS NULL;
+
+
+-- 4. CHECK DELIVERIES WITHOUT VALID REFERENCES
+
+SELECT COUNT(*) AS broken_deliveries
+FROM deliveries d
+LEFT JOIN orders o ON d.order_id = o.order_id
+LEFT JOIN vehicles v ON d.vehicle_id = v.vehicle_id
+LEFT JOIN employees e ON d.driver_id = e.employee_id
+WHERE o.order_id IS NULL
+   OR v.vehicle_id IS NULL
+   OR e.employee_id IS NULL;
+
+
+-- 5. CHECK INVENTORY MOVEMENTS
+
+SELECT COUNT(*) AS broken_inventory_movements
+FROM inventory_movements im
+LEFT JOIN products p ON im.product_id = p.product_id
+LEFT JOIN suppliers s ON im.supplier_id = s.supplier_id
+LEFT JOIN order_items oi ON im.order_item_id = oi.order_item_id
+LEFT JOIN employees e ON im.recorded_by_employee_id = e.employee_id
+WHERE p.product_id IS NULL
+   OR (im.supplier_id IS NOT NULL AND s.supplier_id IS NULL)
+   OR (im.order_item_id IS NOT NULL AND oi.order_item_id IS NULL)
+   OR e.employee_id IS NULL;
+
+
+-- END OF DATA QUALITY CHECKS

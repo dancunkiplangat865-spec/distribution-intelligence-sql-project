@@ -1,0 +1,14 @@
+"supplier_id","supplier_name","county","total_receipts","total_quantity_ordered","total_quantity_received","quantity_shortfall"
+"SUP011","Equator Cola Distributors Ltd","Nairobi",224,149190,144287,4903
+"SUP004","Rift Valley Mineral Waters Ltd","Nakuru",165,108772,106128,2644
+"SUP015","Central Highlands Spring Water Ltd","Nyeri",131,86052,83806,2246
+"SUP002","Mount Kenya Beverage Makers Ltd","Nyeri",50,32994,31073,1921
+"SUP006","Savannah Energy Beverages Ltd","Kiambu",51,34182,32530,1652
+"SUP003","Lakeside Juice Processors Ltd","Kisumu",86,56586,54957,1629
+"SUP001","Kenya Bottlers Consolidated Ltd","Nairobi",90,60420,58896,1524
+"SUP009","Tea Valley Ready-to-Drink Ltd","Kericho",41,27042,25532,1510
+"SUP014","Kenya Malt Beverage Ltd","Nairobi",9,6404,5148,1256
+"SUP012","Great Lakes Soda Works Ltd","Kisumu",46,30438,29516,922
+"SUP008","Kisii Hills Fruit Juices Ltd","Kisii",61,40950,40243,707
+"SUP013","Coast Coconut Beverages Ltd","Mombasa",19,12648,12201,447
+"SUP007","Highlands Dairy Drinks Ltd","Uasin Gishu",27,17466,17083,383

@@ -1,0 +1,26 @@
+employee_id,employee_name,department,job_title,county,employment_date,employee_status
+EMP001,Wanjiku Mwangi,Sales,Sales Manager,Nairobi,2022-04-26,Active
+EMP002,Kipchoge Kamau,Sales,Sales Representative,Nairobi,2020-05-12,Active
+EMP003,Akinyi Odhiambo,Sales,Sales Representative,Nairobi,2023-07-27,Active
+EMP004,Mwende Ngugi,Sales,Sales Representative,Nairobi,2021-11-28,Active
+EMP005,Otieno Koech,Sales,Sales Representative,Nairobi,2025-04-04,Active
+EMP006,Njuguna Mutua,Sales,Sales Representative,Kisumu,2019-02-13,Active
+EMP007,Chepkoech Kariuki,Sales,Sales Representative,Kisumu,2022-10-28,Active
+EMP008,Kibet Ochieng,Sales,Sales Representative,Nakuru,2018-01-21,Active
+EMP009,Nyambura Langat,Sales,Sales Representative,Nakuru,2024-12-30,Active
+EMP010,Omondi Wafula,Sales,Sales Representative,Mombasa,2024-02-28,Active
+EMP011,Jelagat Njeri,Sales,Sales Representative,Mombasa,2022-04-25,Active
+EMP012,Mutiso Simiyu,Sales,Sales Representative,Kisii,2019-05-27,Active
+EMP013,Adhiambo Kiptoo,Warehouse,Warehouse Supervisor,Nairobi,2018-05-16,Active
+EMP014,Kimani Muriuki,Warehouse,Warehouse Clerk,Nairobi,2020-12-12,Active
+EMP015,Wekesa Okello,Warehouse,Warehouse Clerk,Nairobi,2019-04-03,Active
+EMP016,Ruto Jeptoo,Warehouse,Warehouse Clerk,Nairobi,2022-08-02,Active
+EMP017,Chebet Gachanja,Warehouse,Warehouse Clerk,Nakuru,2023-07-04,Active
+EMP018,Gitau Ndungu,Logistics,Driver,Nairobi,2019-03-21,Active
+EMP019,Mugure Macharia,Logistics,Driver,Nairobi,2021-08-02,Active
+EMP020,Kiplagat Barasa,Logistics,Driver,Nairobi,2025-02-10,Active
+EMP021,Auma Wambui,Logistics,Driver,Kisumu,2018-02-02,Active
+EMP022,Ndirangu Ouma,Logistics,Dispatch Coordinator,Nairobi,2021-11-24,Active
+EMP023,Sifuna Maina,Finance,Finance Officer,Nairobi,2021-03-07,Active
+EMP024,Kiptoo Chemutai,Finance,Finance Officer,Nairobi,2021-11-12,Active
+EMP025,Wairimu Kirui,Finance,Accounts Clerk,Nairobi,2019-01-11,On Leave

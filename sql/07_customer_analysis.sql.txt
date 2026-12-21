@@ -1,0 +1,74 @@
+
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 07_customer_analysis.sql
+-- PURPOSE: Analyse customer performance
+-- DATABASE: distribution_intelligence
+
+
+-- Q1. Top 20 customers by revenue
+
+SELECT
+    c.customer_id,
+    c.customer_name,
+    c.county,
+    c.customer_segment,
+    COUNT(o.order_id) AS total_orders,
+    SUM(o.net_amount) AS total_order_value,
+    ROUND(AVG(o.net_amount), 2) AS average_order_value
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+GROUP BY
+    c.customer_id,
+    c.customer_name,
+    c.county,
+    c.customer_segment
+ORDER BY total_order_value DESC
+LIMIT 20;
+
+
+-- Q2. Customer performance by segment
+
+SELECT
+    c.customer_segment,
+    COUNT(DISTINCT c.customer_id) AS total_customers,
+    COUNT(o.order_id) AS total_orders,
+    COALESCE(SUM(o.net_amount), 0) AS total_revenue
+FROM customers c
+LEFT JOIN orders o
+    ON c.customer_id = o.customer_id
+GROUP BY c.customer_segment
+ORDER BY total_revenue DESC;
+
+
+-- Q3. Revenue by county
+
+SELECT
+    c.county,
+    COUNT(DISTINCT c.customer_id) AS total_customers,
+    COUNT(o.order_id) AS total_orders,
+    COALESCE(SUM(o.net_amount), 0) AS total_revenue
+FROM customers c
+LEFT JOIN orders o
+    ON c.customer_id = o.customer_id
+GROUP BY c.county
+ORDER BY total_revenue DESC;
+
+
+-- Q4. Repeat customers
+
+SELECT
+    c.customer_id,
+    c.customer_name,
+    c.county,
+    COUNT(o.order_id) AS total_orders,
+    SUM(o.net_amount) AS total_revenue
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+GROUP BY
+    c.customer_id,
+    c.customer_name,
+    c.county
+HAVING COUNT(o.order_id) > 1
+ORDER BY total_orders DESC;

@@ -1,0 +1,501 @@
+customer_id,customer_name,customer_type,county,town,customer_segment,registration_date,credit_limit,payment_terms_days,customer_status
+CUS0001,Kibanda cha Wambua,Retail Shop,Machakos,Athi River,Standard,2019-10-06,130000,0,Active
+CUS0002,Mama Pima Restaurant - Likoni,Restaurant,Mombasa,Likoni,Standard,2019-11-29,230000,7,Active
+CUS0003,Duka la Kamau,Retail Shop,Kisumu,Ahero,Standard,2019-08-16,50000,0,Active
+CUS0004,Wambua Kiosk 004,Kiosk,Uasin Gishu,Eldoret Town,Micro,2023-11-15,10000,0,Active
+CUS0005,Kibanda cha Mwangi,Retail Shop,Nakuru,Molo,Standard,2022-04-30,120000,7,Inactive
+CUS0006,Pwani Trading Co Ltd,Wholesaler,Kiambu,Thika,Strategic,2019-09-02,775000,60,On Hold
+CUS0007,Achieng Kiosk 007,Kiosk,Kisumu,Kisumu Town,Micro,2019-01-10,10000,0,Inactive
+CUS0008,Kibanda cha Kamau,Retail Shop,Nairobi,Kibera,Standard,2022-02-16,35000,0,Inactive
+CUS0009,Duka la Kerubo,Retail Shop,Kisumu,Ahero,Standard,2021-12-19,150000,0,Active
+CUS0010,Golden Acacia Hotel - Eldoret Town,Hotel,Uasin Gishu,Eldoret Town,Key Account,2023-06-22,670000,45,Active
+CUS0011,Kibanda cha Mutua,Retail Shop,Nairobi,Kibera,Standard,2023-05-05,90000,14,Active
+CUS0012,Kibanda cha Mutua,Retail Shop,Kericho,Kericho Town,Standard,2023-09-09,50000,7,On Hold
+CUS0013,Duka la Mwangi,Retail Shop,Kisumu,Kisumu Town,Standard,2021-07-17,75000,14,On Hold
+CUS0014,Duka la Rotich,Retail Shop,Mombasa,Nyali,Standard,2020-11-19,35000,14,Active
+CUS0015,Kitchen Haven Eldoret - Eldoret Town,Restaurant,Uasin Gishu,Eldoret Town,Standard,2020-04-20,95000,7,Active
+CUS0016,Kibanda cha Maina,Retail Shop,Nairobi,Kibera,Standard,2021-10-22,125000,7,Active
+CUS0017,Wanjiru Kiosk 017,Kiosk,Kiambu,Ruiru,Micro,2019-04-27,25000,0,Active
+CUS0018,Kibanda cha Kiprop,Retail Shop,Uasin Gishu,Turbo,Standard,2021-09-29,90000,0,Active
+CUS0019,Kitchen Haven - Mlolongo,Restaurant,Machakos,Mlolongo,Standard,2020-08-25,145000,7,On Hold
+CUS0020,Duka la Mutua,Retail Shop,Nyeri,Othaya,Standard,2022-11-22,55000,14,Inactive
+CUS0021,Kibanda cha Kamau,Retail Shop,Mombasa,Nyali,Standard,2020-02-02,100000,7,Inactive
+CUS0022,Pwani Trading Co Ltd,Wholesaler,Nakuru,Nakuru Town,Strategic,2020-07-23,1110000,30,Active
+CUS0023,Duka la Rotich,Retail Shop,Kisii,Nyamache,Standard,2020-08-26,60000,0,Active
+CUS0024,Kibanda cha Chebet,Retail Shop,Nairobi,Kasarani,Standard,2020-09-27,80000,7,Active
+CUS0025,Kibanda cha Maina,Retail Shop,Nakuru,Naivasha,Standard,2019-05-31,100000,14,Active
+CUS0026,Mama Pima Restaurant - Molo,Restaurant,Nakuru,Molo,Standard,2024-03-28,150000,30,Active
+CUS0027,Kamau Kiosk 027,Kiosk,Machakos,Mlolongo,Micro,2022-10-29,5000,0,Inactive
+CUS0028,Kibanda cha Kerubo,Retail Shop,Nairobi,Westlands,Standard,2021-11-13,85000,7,Active
+CUS0029,Bahari Bites Machakos - Machakos Town,Restaurant,Machakos,Machakos Town,Standard,2024-03-16,155000,7,On Hold
+CUS0030,Ugali House - Nyali,Restaurant,Mombasa,Nyali,Standard,2021-08-21,215000,14,Active
+CUS0031,Pwani Trading Co Ltd,Wholesaler,Kiambu,Thika,Strategic,2022-10-16,770000,60,Active
+CUS0032,Duka la Wambua,Retail Shop,Machakos,Athi River,Standard,2023-08-08,60000,14,Active
+CUS0033,Duka la Njoroge,Retail Shop,Nakuru,Naivasha,Standard,2019-04-21,70000,0,Active
+CUS0034,Mutua Kiosk 034,Kiosk,Kisii,Suneka,Micro,2023-05-13,15000,0,Active
+CUS0035,Duka la Atieno,Retail Shop,Kericho,Litein,Standard,2019-02-21,85000,14,Active
+CUS0036,Savannah Mart - Nyali,Supermarket,Mombasa,Nyali,Key Account,2022-08-17,840000,45,Active
+CUS0037,Jiko Eats Kipkelion - Kipkelion,Restaurant,Kericho,Kipkelion,Standard,2022-06-19,135000,7,Inactive
+CUS0038,Kibanda cha Kiprop,Retail Shop,Kiambu,Ruiru,Standard,2022-12-06,110000,14,Active
+CUS0039,Baraka Foods Mart Nakuru - Nakuru Town,Supermarket,Nakuru,Nakuru Town,Key Account,2023-05-06,1055000,30,Active
+CUS0040,Kibanda cha Otieno,Retail Shop,Mombasa,Nyali,Standard,2023-11-29,70000,7,Active
+CUS0041,Sunrise Traders Ltd,Wholesaler,Nairobi,Westlands,Strategic,2022-03-31,945000,45,Active
+CUS0042,Duka la Odhiambo,Retail Shop,Kericho,Kipkelion,Standard,2023-05-23,55000,0,On Hold
+CUS0043,Duka la Chebet,Retail Shop,Nakuru,Nakuru Town,Standard,2022-05-20,60000,7,On Hold
+CUS0044,Sizzle Grill - Suneka,Restaurant,Kisii,Suneka,Standard,2023-08-17,125000,14,Active
+CUS0045,Chapati Corner - Machakos Town,Restaurant,Machakos,Machakos Town,Standard,2020-11-13,140000,30,Active
+CUS0046,Atieno Kiosk 046,Kiosk,Nyeri,Nyeri Town,Micro,2021-11-06,20000,0,Active
+CUS0047,Mama Pima Restaurant - Nyeri Town,Restaurant,Nyeri,Nyeri Town,Standard,2020-08-10,110000,30,Active
+CUS0048,Sizzle Grill Mombasa - Mombasa Island,Restaurant,Mombasa,Mombasa Island,Standard,2021-11-10,150000,7,Active
+CUS0049,Duka la Mutua,Retail Shop,Mombasa,Mombasa Island,Standard,2022-01-06,80000,0,Active
+CUS0050,Atieno Kiosk 050,Kiosk,Nakuru,Molo,Micro,2023-05-12,20000,0,Active
+CUS0051,Komarock Express Supermarket - Nyeri Town,Supermarket,Nyeri,Nyeri Town,Key Account,2023-09-17,445000,60,Active
+CUS0052,Mutua Kiosk 052,Kiosk,Nairobi,Nairobi CBD,Micro,2022-10-29,15000,0,Active
+CUS0053,Duka la Njoroge,Retail Shop,Machakos,Machakos Town,Standard,2023-05-28,145000,7,Inactive
+CUS0054,Mama Pima Restaurant - Likoni,Restaurant,Mombasa,Likoni,Standard,2021-05-10,215000,30,Active
+CUS0055,Kibanda cha Wanjiru,Retail Shop,Uasin Gishu,Turbo,Standard,2019-06-29,45000,14,Active
+CUS0056,Nyama Choma Spot - Nyamache,Restaurant,Kisii,Nyamache,Standard,2023-03-10,180000,7,On Hold
+CUS0057,Achieng Kiosk 057,Kiosk,Kisumu,Kondele,Micro,2023-08-26,15000,0,Active
+CUS0058,Savannah Inn - Nyeri Town,Hotel,Nyeri,Nyeri Town,Key Account,2024-04-28,885000,30,Active
+CUS0059,Duka la Chebet,Retail Shop,Kisumu,Kondele,Standard,2019-03-19,135000,7,Inactive
+CUS0060,Odhiambo Kiosk 060,Kiosk,Kiambu,Thika,Micro,2024-01-05,20000,0,Active
+CUS0061,Kerubo Kiosk 061,Kiosk,Nairobi,Nairobi CBD,Micro,2020-02-26,15000,0,Active
+CUS0062,Kibanda cha Kiprop,Retail Shop,Nairobi,Kibera,Standard,2021-08-17,130000,14,Active
+CUS0063,Lake Traders Ltd,Wholesaler,Nyeri,Nyeri Town,Strategic,2021-09-18,755000,45,Active
+CUS0064,Upendo Supermarket - Kisii Town,Supermarket,Kisii,Kisii Town,Key Account,2020-06-15,1060000,30,Active
+CUS0065,Pearl Coast Hotel - Nairobi CBD,Hotel,Nairobi,Nairobi CBD,Key Account,2020-03-16,510000,45,Active
+CUS0066,Kibanda cha Wanjiru,Retail Shop,Mombasa,Likoni,Standard,2020-07-26,50000,7,Active
+CUS0067,Mwangi Kiosk 067,Kiosk,Nyeri,Karatina,Micro,2022-08-04,25000,0,Inactive
+CUS0068,Wambua Kiosk 068,Kiosk,Kericho,Kipkelion,Micro,2021-03-21,15000,0,Active
+CUS0069,Odhiambo Kiosk 069,Kiosk,Mombasa,Nyali,Micro,2019-03-12,10000,0,Active
+CUS0070,Duka la Kerubo,Retail Shop,Kisumu,Kondele,Standard,2021-01-07,65000,0,Inactive
+CUS0071,Duka la Mutua,Retail Shop,Nyeri,Nyeri Town,Standard,2020-01-21,75000,7,Active
+CUS0072,Mutua Kiosk 072,Kiosk,Kiambu,Kiambu Town,Micro,2022-10-08,20000,0,Active
+CUS0073,Kibanda cha Kamau,Retail Shop,Nakuru,Molo,Standard,2024-01-23,145000,0,Inactive
+CUS0074,Kibanda cha Kamau,Retail Shop,Mombasa,Mombasa Island,Standard,2022-05-27,110000,7,Inactive
+CUS0075,Ugali House Kericho - Kericho Town,Restaurant,Kericho,Kericho Town,Standard,2021-04-24,180000,14,Inactive
+CUS0076,Duka la Kerubo,Retail Shop,Kisii,Suneka,Standard,2024-06-06,95000,7,Active
+CUS0077,Kerubo Kiosk 077,Kiosk,Kiambu,Thika,Micro,2023-03-06,15000,0,Active
+CUS0078,Ugali House - Othaya,Restaurant,Nyeri,Othaya,Standard,2022-05-16,220000,7,Active
+CUS0079,Otieno Kiosk 079,Kiosk,Mombasa,Mombasa Island,Micro,2023-03-17,20000,0,Active
+CUS0080,Bahari Bites - Westlands,Restaurant,Nairobi,Westlands,Standard,2021-05-16,80000,14,Active
+CUS0081,Duka la Otieno,Retail Shop,Kericho,Litein,Standard,2019-05-15,75000,14,Active
+CUS0082,Duka la Odhiambo,Retail Shop,Kiambu,Thika,Standard,2021-06-23,105000,0,Active
+CUS0083,Chebet Kiosk 083,Kiosk,Kisumu,Kisumu Town,Micro,2021-11-05,10000,0,Active
+CUS0084,Kibanda cha Odhiambo,Retail Shop,Nakuru,Naivasha,Standard,2020-04-04,125000,14,Active
+CUS0085,Kibanda cha Rotich,Retail Shop,Nyeri,Karatina,Standard,2021-05-08,55000,14,Active
+CUS0086,Atieno Kiosk 086,Kiosk,Mombasa,Nyali,Micro,2019-03-25,15000,0,Active
+CUS0087,Maina Kiosk 087,Kiosk,Kisumu,Ahero,Micro,2019-01-06,5000,0,Active
+CUS0088,Kibanda cha Kerubo,Retail Shop,Kericho,Kericho Town,Standard,2019-06-01,70000,0,Active
+CUS0089,Rotich Kiosk 089,Kiosk,Nyeri,Karatina,Micro,2023-02-26,10000,0,Active
+CUS0090,Kibanda cha Maina,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2021-10-16,30000,7,On Hold
+CUS0091,Rafiki Superstore - Kondele,Supermarket,Kisumu,Kondele,Key Account,2023-11-11,550000,30,Active
+CUS0092,Sizzle Grill - Embakasi,Restaurant,Nairobi,Embakasi,Standard,2020-12-30,200000,7,Active
+CUS0093,Rotich Kiosk 093,Kiosk,Uasin Gishu,Turbo,Micro,2020-07-29,15000,0,Active
+CUS0094,Rotich Kiosk 094,Kiosk,Kisii,Nyamache,Micro,2020-11-30,15000,0,Active
+CUS0095,Pearl Coast Hotel - Ruiru,Hotel,Kiambu,Ruiru,Key Account,2020-09-20,795000,30,Active
+CUS0096,Duka la Atieno,Retail Shop,Kisii,Kisii Town,Standard,2021-04-15,70000,0,Active
+CUS0097,Duka la Rotich,Retail Shop,Machakos,Athi River,Standard,2022-12-07,125000,0,Active
+CUS0098,Duka la Otieno,Retail Shop,Kisii,Kisii Town,Standard,2021-08-01,100000,7,On Hold
+CUS0099,Kibanda cha Rotich,Retail Shop,Uasin Gishu,Eldoret Town,Standard,2024-05-21,50000,14,Active
+CUS0100,Pwani Trading Co Ltd,Wholesaler,Nairobi,Kasarani,Strategic,2022-03-21,1100000,30,Active
+CUS0101,Nyama Choma Spot - Nyali,Restaurant,Mombasa,Nyali,Standard,2021-06-09,160000,14,Active
+CUS0102,Kibanda cha Chebet,Retail Shop,Kisumu,Kondele,Standard,2021-09-25,115000,0,Inactive
+CUS0103,Duka la Wanjiru,Retail Shop,Uasin Gishu,Turbo,Standard,2022-07-13,60000,14,Active
+CUS0104,Duka la Atieno,Retail Shop,Mombasa,Likoni,Standard,2023-07-27,115000,14,Active
+CUS0105,Wanjiru Kiosk 105,Kiosk,Nyeri,Othaya,Micro,2022-09-05,15000,0,On Hold
+CUS0106,Kibanda cha Wanjiru,Retail Shop,Nyeri,Othaya,Standard,2021-07-11,125000,0,Active
+CUS0107,Kibanda cha Mutua,Retail Shop,Kisumu,Kondele,Standard,2022-02-03,85000,14,On Hold
+CUS0108,Rafiki Superstore Kisii - Kisii Town,Supermarket,Kisii,Kisii Town,Key Account,2019-10-05,755000,60,Active
+CUS0109,Rafiki Superstore Kericho - Kericho Town,Supermarket,Kericho,Kericho Town,Key Account,2019-06-29,455000,60,Active
+CUS0110,Rift Valley Lodge Kondele - Kondele,Hotel,Kisumu,Kondele,Key Account,2023-10-28,440000,30,Active
+CUS0111,Rift Valley Lodge - Litein,Hotel,Kericho,Litein,Key Account,2020-08-04,350000,45,Active
+CUS0112,Neema Supermarket - Burnt Forest,Supermarket,Uasin Gishu,Burnt Forest,Key Account,2024-03-27,1075000,45,Inactive
+CUS0113,Duka la Otieno,Retail Shop,Machakos,Mlolongo,Standard,2020-12-22,75000,14,Active
+CUS0114,Savannah Mart - Kondele,Supermarket,Kisumu,Kondele,Key Account,2019-03-07,810000,45,Active
+CUS0115,Kibanda cha Rotich,Retail Shop,Nakuru,Nakuru Town,Standard,2024-02-12,120000,14,Inactive
+CUS0116,Mwangi Kiosk 116,Kiosk,Kisumu,Kondele,Micro,2022-03-15,5000,0,Active
+CUS0117,Duka la Mwangi,Retail Shop,Kiambu,Kiambu Town,Standard,2020-09-23,140000,14,Active
+CUS0118,Chapati Corner Westlands - Westlands,Restaurant,Nairobi,Westlands,Standard,2023-07-02,160000,30,Active
+CUS0119,Nyama Choma Spot Kipkelion - Kipkelion,Restaurant,Kericho,Kipkelion,Standard,2021-11-27,235000,30,Active
+CUS0120,Wambua Kiosk 120,Kiosk,Kericho,Litein,Micro,2024-03-20,20000,0,Active
+CUS0121,Kibanda cha Atieno,Retail Shop,Nyeri,Karatina,Standard,2020-09-11,90000,7,Active
+CUS0122,Mwangaza Distributors Ltd,Wholesaler,Kericho,Kericho Town,Strategic,2020-10-10,1420000,45,Active
+CUS0123,Lake Traders Ltd Karatina,Wholesaler,Nyeri,Karatina,Strategic,2022-09-03,615000,30,On Hold
+CUS0124,Kibanda cha Kamau,Retail Shop,Machakos,Machakos Town,Standard,2020-05-04,140000,7,Active
+CUS0125,Duka la Chebet,Retail Shop,Mombasa,Mombasa Island,Standard,2024-05-04,90000,0,Active
+CUS0126,Kibanda cha Wanjiru,Retail Shop,Nyeri,Karatina,Standard,2022-04-23,50000,0,Active
+CUS0127,Chapati Corner Nakuru - Nakuru Town,Restaurant,Nakuru,Nakuru Town,Standard,2020-09-26,125000,14,Active
+CUS0128,Lake Traders Ltd Nyeri,Wholesaler,Nyeri,Nyeri Town,Strategic,2022-02-15,725000,30,Active
+CUS0129,Duka la Rotich,Retail Shop,Nairobi,Kibera,Standard,2023-04-13,110000,14,On Hold
+CUS0130,Upendo Supermarket - Kondele,Supermarket,Kisumu,Kondele,Key Account,2023-06-23,670000,60,Active
+CUS0131,Baraka Foods Mart - Mlolongo,Supermarket,Machakos,Mlolongo,Key Account,2024-02-14,625000,60,Active
+CUS0132,Kibanda cha Mwangi,Retail Shop,Mombasa,Mombasa Island,Standard,2020-07-16,130000,14,Inactive
+CUS0133,Duka la Achieng,Retail Shop,Kiambu,Kiambu Town,Standard,2019-11-27,95000,0,Active
+CUS0134,Duka la Wambua,Retail Shop,Mombasa,Mombasa Island,Standard,2022-02-20,60000,7,Active
+CUS0135,Duka la Mutua,Retail Shop,Kisumu,Kondele,Standard,2021-03-20,75000,7,Active
+CUS0136,Kibanda cha Achieng,Retail Shop,Kisii,Kisii Town,Standard,2019-11-06,110000,0,Active
+CUS0137,Kibanda cha Kiprop,Retail Shop,Nairobi,Kasarani,Standard,2021-12-28,75000,0,Active
+CUS0138,Kibanda cha Wambua,Retail Shop,Nyeri,Nyeri Town,Standard,2023-08-20,100000,0,Inactive
+CUS0139,Kibanda cha Wambua,Retail Shop,Nakuru,Naivasha,Standard,2021-04-07,125000,7,Active
+CUS0140,Duka la Kiprop,Retail Shop,Machakos,Mlolongo,Standard,2022-02-26,85000,14,Inactive
+CUS0141,Kibanda cha Mutua,Retail Shop,Kisii,Nyamache,Standard,2020-05-23,30000,14,Active
+CUS0142,Duka la Otieno,Retail Shop,Kisii,Kisii Town,Standard,2019-02-19,40000,0,Active
+CUS0143,Duka la Rotich,Retail Shop,Kericho,Litein,Standard,2021-07-26,80000,0,On Hold
+CUS0144,Ugali House - Machakos Town,Restaurant,Machakos,Machakos Town,Standard,2022-05-31,235000,30,Active
+CUS0145,Kibanda cha Kamau,Retail Shop,Machakos,Mlolongo,Standard,2022-09-23,130000,14,Active
+CUS0146,Mama Pima Restaurant - Litein,Restaurant,Kericho,Litein,Standard,2024-04-06,145000,7,Active
+CUS0147,Duka la Chebet,Retail Shop,Nyeri,Karatina,Standard,2019-07-26,90000,14,Active
+CUS0148,Mutua Kiosk 148,Kiosk,Nakuru,Naivasha,Micro,2022-07-26,10000,0,Active
+CUS0149,Rift Valley Lodge Machakos - Machakos Town,Hotel,Machakos,Machakos Town,Key Account,2023-12-03,775000,30,Active
+CUS0150,Kamau Kiosk 150,Kiosk,Kiambu,Thika,Micro,2024-01-05,20000,0,Active
+CUS0151,Kibanda cha Odhiambo,Retail Shop,Nakuru,Nakuru Town,Standard,2022-02-06,35000,7,Active
+CUS0152,Duka la Rotich,Retail Shop,Mombasa,Nyali,Standard,2019-02-13,125000,0,Active
+CUS0153,Kibanda cha Kamau,Retail Shop,Uasin Gishu,Turbo,Standard,2022-10-11,120000,14,Active
+CUS0154,Chapati Corner - Litein,Restaurant,Kericho,Litein,Standard,2023-08-26,150000,14,Active
+CUS0155,Kibanda cha Chebet,Retail Shop,Nyeri,Karatina,Standard,2023-12-06,50000,7,Active
+CUS0156,Kibanda cha Wambua,Retail Shop,Nyeri,Othaya,Standard,2019-10-27,80000,0,Active
+CUS0157,Savannah Inn - Turbo,Hotel,Uasin Gishu,Turbo,Key Account,2019-05-05,535000,30,Active
+CUS0158,Duka la Kerubo,Retail Shop,Nairobi,Embakasi,Standard,2021-10-25,50000,14,Active
+CUS0159,Mwangaza Distributors Ltd Nyamache,Wholesaler,Kisii,Nyamache,Strategic,2020-07-16,935000,60,Active
+CUS0160,Highlands Hotel Machakos - Machakos Town,Hotel,Machakos,Machakos Town,Key Account,2021-08-24,705000,30,Active
+CUS0161,Kibanda cha Odhiambo,Retail Shop,Kericho,Kipkelion,Standard,2021-02-13,110000,7,Active
+CUS0162,Kibanda cha Kerubo,Retail Shop,Nyeri,Othaya,Standard,2021-05-12,100000,7,Active
+CUS0163,Kibanda cha Kerubo,Retail Shop,Mombasa,Nyali,Standard,2021-10-01,40000,14,Active
+CUS0164,Jacaranda Hotel Kericho - Kericho Town,Hotel,Kericho,Kericho Town,Key Account,2021-03-22,810000,45,Active
+CUS0165,Lake Traders Ltd,Wholesaler,Kisumu,Kisumu Town,Strategic,2019-02-25,1235000,45,Active
+CUS0166,Nyama Choma Spot Nyamache - Nyamache,Restaurant,Kisii,Nyamache,Standard,2023-05-27,230000,14,Active
+CUS0167,Sizzle Grill Ahero - Ahero,Restaurant,Kisumu,Ahero,Standard,2024-03-02,175000,7,Active
+CUS0168,Ugali House Thika - Thika,Restaurant,Kiambu,Thika,Standard,2021-03-08,245000,14,Inactive
+CUS0169,Rift Valley Lodge Nyali - Nyali,Hotel,Mombasa,Nyali,Key Account,2022-10-18,495000,45,Active
+CUS0170,Makena Wholesale Ltd Kasarani,Wholesaler,Nairobi,Kasarani,Strategic,2022-09-21,1375000,60,Active
+CUS0171,Duka la Wanjiru,Retail Shop,Kisumu,Ahero,Standard,2021-11-23,125000,7,Active
+CUS0172,Jiko Eats - Eldoret Town,Restaurant,Uasin Gishu,Eldoret Town,Standard,2024-02-17,135000,30,Active
+CUS0173,Sizzle Grill Ahero - Ahero,Restaurant,Kisumu,Ahero,Standard,2022-06-11,195000,7,Inactive
+CUS0174,Komarock Express Supermarket Kisumu - Kisumu Town,Supermarket,Kisumu,Kisumu Town,Key Account,2022-11-12,615000,45,Inactive
+CUS0175,Chapati Corner Kiambu - Kiambu Town,Restaurant,Kiambu,Kiambu Town,Standard,2022-07-28,100000,7,Active
+CUS0176,Sizzle Grill - Burnt Forest,Restaurant,Uasin Gishu,Burnt Forest,Standard,2023-02-09,200000,7,Active
+CUS0177,Duka la Njoroge,Retail Shop,Kisii,Nyamache,Standard,2020-07-12,105000,14,Active
+CUS0178,Maina Kiosk 178,Kiosk,Kisii,Kisii Town,Micro,2022-07-03,15000,0,Active
+CUS0179,Duka la Odhiambo,Retail Shop,Nyeri,Nyeri Town,Standard,2019-02-11,35000,7,Active
+CUS0180,Duka la Wanjiru,Retail Shop,Machakos,Machakos Town,Standard,2019-05-26,45000,14,Active
+CUS0181,Duka la Rotich,Retail Shop,Machakos,Mlolongo,Standard,2020-12-28,130000,14,Active
+CUS0182,Chapati Corner - Nairobi CBD,Restaurant,Nairobi,Nairobi CBD,Standard,2020-03-16,170000,30,Active
+CUS0183,Duka la Kerubo,Retail Shop,Kiambu,Ruiru,Standard,2020-12-04,45000,7,Active
+CUS0184,Kitchen Haven - Embakasi,Restaurant,Nairobi,Embakasi,Standard,2021-01-26,120000,7,On Hold
+CUS0185,Kibanda cha Atieno,Retail Shop,Kisumu,Kondele,Standard,2023-07-10,90000,0,Inactive
+CUS0186,Duka la Wambua,Retail Shop,Kisumu,Ahero,Standard,2022-05-28,90000,0,Active
+CUS0187,Duka la Odhiambo,Retail Shop,Machakos,Machakos Town,Standard,2022-08-27,105000,14,Active
+CUS0188,Upendo Supermarket Ruiru - Ruiru,Supermarket,Kiambu,Ruiru,Key Account,2019-06-29,810000,30,Active
+CUS0189,Kibanda cha Njoroge,Retail Shop,Machakos,Mlolongo,Standard,2019-01-07,65000,0,Active
+CUS0190,Kibanda cha Chebet,Retail Shop,Nairobi,Kibera,Standard,2022-04-24,100000,14,Active
+CUS0191,Kibanda cha Mwangi,Retail Shop,Nakuru,Nakuru Town,Standard,2021-06-19,100000,14,Active
+CUS0192,Pearl Coast Hotel Kisumu - Kisumu Town,Hotel,Kisumu,Kisumu Town,Key Account,2020-11-28,690000,30,Active
+CUS0193,Kibanda cha Kamau,Retail Shop,Uasin Gishu,Eldoret Town,Standard,2019-05-14,110000,14,Inactive
+CUS0194,Duka la Wambua,Retail Shop,Mombasa,Mombasa Island,Standard,2022-09-06,85000,7,Active
+CUS0195,Nyama Choma Spot - Nakuru Town,Restaurant,Nakuru,Nakuru Town,Standard,2021-05-14,240000,30,Inactive
+CUS0196,Kitchen Haven - Kipkelion,Restaurant,Kericho,Kipkelion,Standard,2021-04-02,175000,7,Active
+CUS0197,Duka la Rotich,Retail Shop,Mombasa,Nyali,Standard,2020-09-24,55000,0,Active
+CUS0198,Pearl Coast Hotel - Embakasi,Hotel,Nairobi,Embakasi,Key Account,2022-05-27,725000,30,Inactive
+CUS0199,Mama Pima Restaurant Karatina - Karatina,Restaurant,Nyeri,Karatina,Standard,2020-08-10,180000,7,Active
+CUS0200,Kibanda cha Kamau,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2020-09-08,90000,0,Active
+CUS0201,Kibanda cha Kiprop,Retail Shop,Machakos,Machakos Town,Standard,2023-05-05,115000,7,Active
+CUS0202,Makena Wholesale Ltd,Wholesaler,Machakos,Athi River,Strategic,2020-07-03,875000,60,Active
+CUS0203,Makena Wholesale Ltd Nyamache,Wholesaler,Kisii,Nyamache,Strategic,2021-06-09,1315000,60,Active
+CUS0204,Duka la Wanjiru,Retail Shop,Nairobi,Nairobi CBD,Standard,2020-05-13,50000,14,Active
+CUS0205,Kibanda cha Odhiambo,Retail Shop,Nakuru,Nakuru Town,Standard,2019-07-14,100000,0,Active
+CUS0206,Sizzle Grill - Kisii Town,Restaurant,Kisii,Kisii Town,Standard,2023-12-05,235000,7,Active
+CUS0207,Kibanda cha Wanjiru,Retail Shop,Kiambu,Ruiru,Standard,2019-04-12,110000,0,Active
+CUS0208,Kibanda cha Kiprop,Retail Shop,Nairobi,Nairobi CBD,Standard,2023-11-30,105000,14,Active
+CUS0209,Kibanda cha Wambua,Retail Shop,Nairobi,Kibera,Standard,2021-07-22,100000,7,Inactive
+CUS0210,Mama Pima Restaurant Westlands - Westlands,Restaurant,Nairobi,Westlands,Standard,2022-04-16,105000,7,Active
+CUS0211,Kibanda cha Chebet,Retail Shop,Kisumu,Kondele,Standard,2020-09-30,110000,14,Active
+CUS0212,Lakeview Lodge - Kipkelion,Hotel,Kericho,Kipkelion,Key Account,2020-10-22,730000,30,Active
+CUS0213,Kibanda cha Wanjiru,Retail Shop,Mombasa,Nyali,Standard,2019-08-15,150000,0,Active
+CUS0214,Duka la Otieno,Retail Shop,Kiambu,Thika,Standard,2023-01-22,115000,7,Inactive
+CUS0215,Chebet Kiosk 215,Kiosk,Nyeri,Karatina,Micro,2022-07-06,20000,0,Active
+CUS0216,Kibanda cha Achieng,Retail Shop,Machakos,Mlolongo,Standard,2020-03-08,135000,14,Active
+CUS0217,Duka la Otieno,Retail Shop,Mombasa,Mombasa Island,Standard,2020-05-10,70000,7,On Hold
+CUS0218,Duka la Otieno,Retail Shop,Nakuru,Naivasha,Standard,2020-06-17,120000,7,Active
+CUS0219,Duka la Mutua,Retail Shop,Uasin Gishu,Turbo,Standard,2019-02-22,65000,7,Active
+CUS0220,Atieno Kiosk 220,Kiosk,Nyeri,Karatina,Micro,2020-05-26,20000,0,Active
+CUS0221,Pearl Coast Hotel Mombasa - Mombasa Island,Hotel,Mombasa,Mombasa Island,Key Account,2020-12-25,370000,45,Active
+CUS0222,Kitchen Haven - Thika,Restaurant,Kiambu,Thika,Standard,2023-05-01,170000,30,Active
+CUS0223,Mama Pima Restaurant - Karatina,Restaurant,Nyeri,Karatina,Standard,2022-06-30,220000,30,Inactive
+CUS0224,Duka la Wambua,Retail Shop,Uasin Gishu,Turbo,Standard,2022-12-08,75000,0,Active
+CUS0225,Sizzle Grill - Burnt Forest,Restaurant,Uasin Gishu,Burnt Forest,Standard,2023-02-20,200000,14,Active
+CUS0226,Duka la Atieno,Retail Shop,Nairobi,Embakasi,Standard,2023-01-09,60000,14,Active
+CUS0227,Duka la Kerubo,Retail Shop,Nakuru,Molo,Standard,2019-02-09,100000,7,Active
+CUS0228,Duka la Mwangi,Retail Shop,Mombasa,Nyali,Standard,2020-11-23,115000,7,On Hold
+CUS0229,Kibanda cha Kerubo,Retail Shop,Kisii,Nyamache,Standard,2020-06-10,30000,0,Active
+CUS0230,Maina Kiosk 230,Kiosk,Kisumu,Ahero,Micro,2021-07-28,20000,0,Active
+CUS0231,Rotich Kiosk 231,Kiosk,Nakuru,Molo,Micro,2019-03-28,20000,0,Active
+CUS0232,Kibanda cha Wanjiru,Retail Shop,Nakuru,Naivasha,Standard,2024-05-15,50000,14,Active
+CUS0233,Duka la Otieno,Retail Shop,Kiambu,Ruiru,Standard,2020-12-01,100000,0,Inactive
+CUS0234,Mwangaza Distributors Ltd,Wholesaler,Kericho,Litein,Strategic,2022-10-13,1305000,30,Active
+CUS0235,Golden Acacia Hotel - Kiambu Town,Hotel,Kiambu,Kiambu Town,Key Account,2021-11-22,555000,30,Active
+CUS0236,Chebet Kiosk 236,Kiosk,Uasin Gishu,Eldoret Town,Micro,2020-02-25,20000,0,Active
+CUS0237,Jiko Eats - Kericho Town,Restaurant,Kericho,Kericho Town,Standard,2020-01-30,230000,14,Active
+CUS0238,Otieno Kiosk 238,Kiosk,Kericho,Kipkelion,Micro,2021-11-06,20000,0,Active
+CUS0239,Kibanda cha Chebet,Retail Shop,Nyeri,Othaya,Standard,2023-02-23,100000,14,Inactive
+CUS0240,Upendo Supermarket Burnt - Burnt Forest,Supermarket,Uasin Gishu,Burnt Forest,Key Account,2019-12-20,985000,60,Active
+CUS0241,Savannah Mart - Kisumu Town,Supermarket,Kisumu,Kisumu Town,Key Account,2023-08-23,980000,45,Active
+CUS0242,Jiko Eats Molo - Molo,Restaurant,Nakuru,Molo,Standard,2020-05-17,135000,7,Active
+CUS0243,Duka la Otieno,Retail Shop,Nairobi,Nairobi CBD,Standard,2023-12-23,40000,7,Active
+CUS0244,Kibanda cha Achieng,Retail Shop,Kiambu,Kiambu Town,Standard,2019-04-14,85000,7,Active
+CUS0245,Kibanda cha Atieno,Retail Shop,Uasin Gishu,Turbo,Standard,2019-12-20,125000,0,Active
+CUS0246,Kenya Fresh Wholesalers Ltd,Wholesaler,Nairobi,Embakasi,Strategic,2020-11-25,1105000,30,Active
+CUS0247,Makena Wholesale Ltd,Wholesaler,Kiambu,Kiambu Town,Strategic,2021-03-24,505000,30,Active
+CUS0248,Kiprop Kiosk 248,Kiosk,Uasin Gishu,Eldoret Town,Micro,2019-03-24,20000,0,Active
+CUS0249,Duka la Otieno,Retail Shop,Kisii,Nyamache,Standard,2024-01-28,70000,7,Active
+CUS0250,Njoroge Kiosk 250,Kiosk,Kiambu,Thika,Micro,2019-12-15,20000,0,Active
+CUS0251,Duka la Mutua,Retail Shop,Mombasa,Likoni,Standard,2024-06-19,105000,14,On Hold
+CUS0252,Duka la Njoroge,Retail Shop,Kericho,Kipkelion,Standard,2022-12-03,50000,0,Active
+CUS0253,Duka la Atieno,Retail Shop,Kiambu,Kiambu Town,Standard,2024-04-16,150000,7,Active
+CUS0254,Duka la Kerubo,Retail Shop,Uasin Gishu,Turbo,Standard,2022-02-03,145000,7,Active
+CUS0255,Kibanda cha Njoroge,Retail Shop,Kisumu,Kisumu Town,Standard,2019-07-08,105000,0,Active
+CUS0256,Duka la Njoroge,Retail Shop,Nakuru,Naivasha,Standard,2021-01-12,95000,14,Active
+CUS0257,Duka la Otieno,Retail Shop,Kiambu,Ruiru,Standard,2024-01-28,60000,14,Active
+CUS0258,Chebet Kiosk 258,Kiosk,Kericho,Kericho Town,Micro,2021-12-14,10000,0,On Hold
+CUS0259,Kibanda cha Wanjiru,Retail Shop,Kisumu,Ahero,Standard,2024-03-18,110000,7,Active
+CUS0260,Kibanda cha Rotich,Retail Shop,Kericho,Kericho Town,Standard,2020-06-07,140000,0,Active
+CUS0261,Duka la Wambua,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2019-01-16,85000,7,Active
+CUS0262,Duka la Kamau,Retail Shop,Kiambu,Thika,Standard,2020-06-23,85000,7,On Hold
+CUS0263,Duka la Njoroge,Retail Shop,Kericho,Litein,Standard,2020-10-14,45000,14,Active
+CUS0264,Duka la Achieng,Retail Shop,Mombasa,Nyali,Standard,2023-10-15,100000,14,Active
+CUS0265,Duka la Mwangi,Retail Shop,Nakuru,Molo,Standard,2022-06-28,135000,7,Active
+CUS0266,Kerubo Kiosk 266,Kiosk,Nyeri,Othaya,Micro,2023-05-24,20000,0,Active
+CUS0267,Kibanda cha Odhiambo,Retail Shop,Kiambu,Kiambu Town,Standard,2021-03-18,140000,7,Active
+CUS0268,Jiko Eats - Thika,Restaurant,Kiambu,Thika,Standard,2022-05-02,180000,7,Active
+CUS0269,Duka la Kerubo,Retail Shop,Kisumu,Kondele,Standard,2019-10-13,95000,14,Active
+CUS0270,Kibanda cha Njoroge,Retail Shop,Mombasa,Mombasa Island,Standard,2021-08-24,70000,14,On Hold
+CUS0271,Duka la Kamau,Retail Shop,Kisii,Kisii Town,Standard,2019-11-10,55000,7,On Hold
+CUS0272,Odhiambo Kiosk 272,Kiosk,Mombasa,Mombasa Island,Micro,2022-09-25,20000,0,Active
+CUS0273,Kitchen Haven - Likoni,Restaurant,Mombasa,Likoni,Standard,2022-02-09,155000,14,Active
+CUS0274,Duka la Maina,Retail Shop,Kisii,Suneka,Standard,2020-09-18,35000,0,Active
+CUS0275,Achieng Kiosk 275,Kiosk,Mombasa,Nyali,Micro,2024-04-21,20000,0,Active
+CUS0276,Duka la Kiprop,Retail Shop,Nairobi,Embakasi,Standard,2023-04-16,140000,14,Active
+CUS0277,Duka la Chebet,Retail Shop,Nakuru,Molo,Standard,2023-04-21,100000,7,Active
+CUS0278,Bahari Bites - Embakasi,Restaurant,Nairobi,Embakasi,Standard,2022-11-16,85000,14,Active
+CUS0279,Duka la Kamau,Retail Shop,Nairobi,Nairobi CBD,Standard,2023-09-15,90000,14,Active
+CUS0280,Kibanda cha Wanjiru,Retail Shop,Nyeri,Othaya,Standard,2023-02-20,110000,7,Active
+CUS0281,Jiko Eats Mlolongo - Mlolongo,Restaurant,Machakos,Mlolongo,Standard,2021-11-29,80000,7,Active
+CUS0282,Duka la Mutua,Retail Shop,Nairobi,Kibera,Standard,2019-02-10,30000,14,Active
+CUS0283,Wambua Kiosk 283,Kiosk,Uasin Gishu,Eldoret Town,Micro,2022-10-11,15000,0,Active
+CUS0284,Rift Valley Lodge Westlands - Westlands,Hotel,Nairobi,Westlands,Key Account,2021-11-10,880000,30,Active
+CUS0285,Duka la Achieng,Retail Shop,Kisumu,Kisumu Town,Standard,2022-07-10,115000,0,Active
+CUS0286,Kibanda cha Kiprop,Retail Shop,Kisii,Suneka,Standard,2023-11-02,55000,14,Active
+CUS0287,Duka la Chebet,Retail Shop,Nairobi,Westlands,Standard,2021-11-29,45000,7,Active
+CUS0288,Chapati Corner Thika - Thika,Restaurant,Kiambu,Thika,Standard,2020-02-27,110000,30,Active
+CUS0289,Duka la Kamau,Retail Shop,Kericho,Litein,Standard,2021-07-02,140000,0,Active
+CUS0290,Kerubo Kiosk 290,Kiosk,Kisii,Kisii Town,Micro,2020-12-20,10000,0,Inactive
+CUS0291,Atieno Kiosk 291,Kiosk,Kisii,Nyamache,Micro,2021-08-10,20000,0,On Hold
+CUS0292,Mwangi Kiosk 292,Kiosk,Kisii,Suneka,Micro,2020-07-10,10000,0,Active
+CUS0293,Kenya Fresh Wholesalers Ltd,Wholesaler,Kiambu,Ruiru,Strategic,2023-10-31,1380000,30,Active
+CUS0294,Duka la Njoroge,Retail Shop,Kisii,Suneka,Standard,2019-09-18,60000,7,Active
+CUS0295,Duka la Maina,Retail Shop,Machakos,Machakos Town,Standard,2022-07-10,95000,7,Inactive
+CUS0296,Duka la Maina,Retail Shop,Kericho,Kipkelion,Standard,2020-01-25,145000,0,Active
+CUS0297,Kitchen Haven - Nyeri Town,Restaurant,Nyeri,Nyeri Town,Standard,2023-04-17,185000,7,Active
+CUS0298,Kibanda cha Mwangi,Retail Shop,Machakos,Mlolongo,Standard,2020-04-06,105000,14,Active
+CUS0299,Kibanda cha Chebet,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2022-01-21,130000,14,Active
+CUS0300,Duka la Kerubo,Retail Shop,Kiambu,Ruiru,Standard,2024-05-26,60000,0,Active
+CUS0301,Kibanda cha Mutua,Retail Shop,Kisii,Suneka,Standard,2022-02-05,125000,7,Active
+CUS0302,Kitchen Haven Burnt - Burnt Forest,Restaurant,Uasin Gishu,Burnt Forest,Standard,2019-02-22,140000,30,Active
+CUS0303,Pwani Trading Co Ltd,Wholesaler,Uasin Gishu,Burnt Forest,Strategic,2024-06-06,1325000,30,Active
+CUS0304,Duka la Kerubo,Retail Shop,Nakuru,Nakuru Town,Standard,2020-04-13,75000,0,Inactive
+CUS0305,Pearl Coast Hotel - Nyamache,Hotel,Kisii,Nyamache,Key Account,2024-02-27,610000,45,Active
+CUS0306,Kibanda cha Wambua,Retail Shop,Nairobi,Embakasi,Standard,2019-06-03,130000,0,Active
+CUS0307,Duka la Kamau,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2022-07-04,115000,14,Active
+CUS0308,Duka la Mutua,Retail Shop,Uasin Gishu,Eldoret Town,Standard,2021-01-27,80000,0,Active
+CUS0309,Duka la Otieno,Retail Shop,Machakos,Athi River,Standard,2021-06-06,30000,7,Active
+CUS0310,Duka la Kerubo,Retail Shop,Kericho,Kericho Town,Standard,2024-05-06,85000,0,Active
+CUS0311,Duka la Njoroge,Retail Shop,Kiambu,Ruiru,Standard,2020-09-04,105000,14,Active
+CUS0312,Nyama Choma Spot Turbo - Turbo,Restaurant,Uasin Gishu,Turbo,Standard,2024-03-28,250000,14,Active
+CUS0313,Kibanda cha Atieno,Retail Shop,Nairobi,Westlands,Standard,2023-01-23,85000,0,Active
+CUS0314,Kibanda cha Kiprop,Retail Shop,Kisii,Kisii Town,Standard,2021-10-17,120000,0,Active
+CUS0315,Lakeview Lodge - Suneka,Hotel,Kisii,Suneka,Key Account,2022-09-24,550000,30,Active
+CUS0316,Sunrise Traders Ltd,Wholesaler,Nairobi,Westlands,Strategic,2024-01-18,1355000,30,Active
+CUS0317,Kibanda cha Maina,Retail Shop,Nairobi,Embakasi,Standard,2020-02-10,35000,14,Active
+CUS0318,Duka la Wanjiru,Retail Shop,Kisumu,Kondele,Standard,2022-03-16,115000,14,Active
+CUS0319,Kenya Fresh Wholesalers Ltd,Wholesaler,Nairobi,Westlands,Strategic,2023-04-21,990000,30,Active
+CUS0320,Lake Traders Ltd,Wholesaler,Kiambu,Kiambu Town,Strategic,2022-02-16,1075000,45,Active
+CUS0321,Kitchen Haven - Ahero,Restaurant,Kisumu,Ahero,Standard,2022-02-14,200000,7,Active
+CUS0322,Kibanda cha Wanjiru,Retail Shop,Nyeri,Othaya,Standard,2023-01-28,110000,0,Active
+CUS0323,Kibanda cha Njoroge,Retail Shop,Machakos,Mlolongo,Standard,2021-07-10,125000,7,Active
+CUS0324,Rift Valley Lodge - Litein,Hotel,Kericho,Litein,Key Account,2022-09-16,500000,30,Active
+CUS0325,Lakeview Lodge Athi - Athi River,Hotel,Machakos,Athi River,Key Account,2019-03-10,560000,45,Active
+CUS0326,Kitchen Haven - Ahero,Restaurant,Kisumu,Ahero,Standard,2022-09-27,220000,14,Inactive
+CUS0327,Kitchen Haven - Burnt Forest,Restaurant,Uasin Gishu,Burnt Forest,Standard,2022-03-11,130000,14,Active
+CUS0328,Sunrise Traders Ltd,Wholesaler,Mombasa,Mombasa Island,Strategic,2021-05-23,745000,30,Active
+CUS0329,Mama Pima Restaurant - Ruiru,Restaurant,Kiambu,Ruiru,Standard,2019-11-15,85000,14,Active
+CUS0330,Kibanda cha Wambua,Retail Shop,Kiambu,Kiambu Town,Standard,2019-12-03,80000,0,Active
+CUS0331,Nyama Choma Spot Nyamache - Nyamache,Restaurant,Kisii,Nyamache,Standard,2019-02-22,100000,30,Active
+CUS0332,Kibanda cha Kiprop,Retail Shop,Kisumu,Kondele,Standard,2019-07-01,50000,14,Active
+CUS0333,Otieno Kiosk 333,Kiosk,Nyeri,Nyeri Town,Micro,2020-06-28,10000,0,On Hold
+CUS0334,Sizzle Grill - Ruiru,Restaurant,Kiambu,Ruiru,Standard,2019-12-29,75000,30,Active
+CUS0335,Wanjiru Kiosk 335,Kiosk,Kisumu,Kondele,Micro,2020-04-07,5000,0,Inactive
+CUS0336,Duka la Atieno,Retail Shop,Nakuru,Nakuru Town,Standard,2023-12-24,55000,7,Active
+CUS0337,Duka la Rotich,Retail Shop,Kisumu,Kisumu Town,Standard,2020-10-05,120000,7,Active
+CUS0338,Upendo Supermarket - Nyeri Town,Supermarket,Nyeri,Nyeri Town,Key Account,2023-01-01,860000,45,Active
+CUS0339,Golden Acacia Hotel - Westlands,Hotel,Nairobi,Westlands,Key Account,2023-01-17,595000,45,Active
+CUS0340,Duka la Njoroge,Retail Shop,Kericho,Kericho Town,Standard,2020-01-07,140000,14,On Hold
+CUS0341,Kiprop Kiosk 341,Kiosk,Machakos,Machakos Town,Micro,2021-12-09,20000,0,Active
+CUS0342,Duka la Wanjiru,Retail Shop,Kericho,Litein,Standard,2023-10-03,50000,0,Active
+CUS0343,Kibanda cha Rotich,Retail Shop,Kiambu,Kiambu Town,Standard,2020-06-05,65000,7,Active
+CUS0344,Pwani Trading Co Ltd Machakos,Wholesaler,Machakos,Machakos Town,Strategic,2021-02-27,1265000,45,Active
+CUS0345,Odhiambo Kiosk 345,Kiosk,Nairobi,Westlands,Micro,2020-02-04,25000,0,Inactive
+CUS0346,Nyama Choma Spot Mombasa - Mombasa Island,Restaurant,Mombasa,Mombasa Island,Standard,2020-03-29,145000,14,Active
+CUS0347,Duka la Achieng,Retail Shop,Kisii,Kisii Town,Standard,2023-06-08,140000,14,Active
+CUS0348,Maina Kiosk 348,Kiosk,Uasin Gishu,Eldoret Town,Micro,2023-11-10,5000,0,Active
+CUS0349,Kibanda cha Kerubo,Retail Shop,Kisii,Nyamache,Standard,2022-05-28,120000,7,Active
+CUS0350,Duka la Kerubo,Retail Shop,Kisumu,Ahero,Standard,2022-01-24,80000,0,On Hold
+CUS0351,Kibanda cha Achieng,Retail Shop,Uasin Gishu,Eldoret Town,Standard,2020-01-06,55000,14,Active
+CUS0352,Mama Pima Restaurant - Nairobi CBD,Restaurant,Nairobi,Nairobi CBD,Standard,2023-12-09,150000,7,Active
+CUS0353,Ugali House Kericho - Kericho Town,Restaurant,Kericho,Kericho Town,Standard,2024-06-21,130000,14,Active
+CUS0354,Kibanda cha Njoroge,Retail Shop,Kisii,Kisii Town,Standard,2023-07-19,125000,0,Active
+CUS0355,Bahari Bites - Kericho Town,Restaurant,Kericho,Kericho Town,Standard,2021-08-21,170000,30,On Hold
+CUS0356,Duka la Chebet,Retail Shop,Kisii,Suneka,Standard,2020-09-17,135000,0,On Hold
+CUS0357,Kibanda cha Mwangi,Retail Shop,Kericho,Kericho Town,Standard,2023-03-10,55000,7,Active
+CUS0358,Duka la Kerubo,Retail Shop,Machakos,Athi River,Standard,2020-03-13,115000,14,Active
+CUS0359,Duka la Kiprop,Retail Shop,Kiambu,Kiambu Town,Standard,2019-05-01,150000,0,Inactive
+CUS0360,Rotich Kiosk 360,Kiosk,Nyeri,Karatina,Micro,2019-08-05,15000,0,Active
+CUS0361,Kenya Fresh Wholesalers Ltd Embakasi,Wholesaler,Nairobi,Embakasi,Strategic,2022-04-28,720000,60,Active
+CUS0362,Kibanda cha Kerubo,Retail Shop,Nyeri,Nyeri Town,Standard,2023-09-27,65000,14,Active
+CUS0363,Duka la Kamau,Retail Shop,Nakuru,Nakuru Town,Standard,2020-10-19,125000,14,Active
+CUS0364,Savannah Mart Nyeri - Nyeri Town,Supermarket,Nyeri,Nyeri Town,Key Account,2019-02-12,795000,60,Inactive
+CUS0365,Duka la Odhiambo,Retail Shop,Nyeri,Othaya,Standard,2023-10-03,30000,0,Active
+CUS0366,Ugali House Othaya - Othaya,Restaurant,Nyeri,Othaya,Standard,2023-11-16,120000,30,Active
+CUS0367,Pearl Coast Hotel - Kasarani,Hotel,Nairobi,Kasarani,Key Account,2022-08-14,400000,30,Active
+CUS0368,Sizzle Grill - Kibera,Restaurant,Nairobi,Kibera,Standard,2022-04-21,65000,30,Active
+CUS0369,Duka la Kerubo,Retail Shop,Mombasa,Nyali,Standard,2022-11-23,80000,14,Active
+CUS0370,Kibanda cha Maina,Retail Shop,Machakos,Machakos Town,Standard,2023-02-08,115000,0,On Hold
+CUS0371,Otieno Kiosk 371,Kiosk,Nairobi,Nairobi CBD,Micro,2020-02-18,10000,0,Active
+CUS0372,Chapati Corner - Embakasi,Restaurant,Nairobi,Embakasi,Standard,2021-07-18,95000,30,Active
+CUS0373,Kiprop Kiosk 373,Kiosk,Kisii,Kisii Town,Micro,2021-11-20,15000,0,Active
+CUS0374,Kibanda cha Kerubo,Retail Shop,Kisumu,Kisumu Town,Standard,2020-10-20,140000,14,Active
+CUS0375,Kibanda cha Kiprop,Retail Shop,Kisumu,Kisumu Town,Standard,2021-02-02,120000,0,Active
+CUS0376,Kibanda cha Odhiambo,Retail Shop,Mombasa,Likoni,Standard,2023-05-03,105000,14,Active
+CUS0377,Makena Wholesale Ltd,Wholesaler,Machakos,Machakos Town,Strategic,2022-12-05,665000,45,Active
+CUS0378,Achieng Kiosk 378,Kiosk,Uasin Gishu,Turbo,Micro,2022-12-15,20000,0,Active
+CUS0379,Savannah Inn Likoni - Likoni,Hotel,Mombasa,Likoni,Key Account,2022-03-24,645000,45,Active
+CUS0380,Neema Supermarket - Naivasha,Supermarket,Nakuru,Naivasha,Key Account,2019-12-24,1025000,60,Inactive
+CUS0381,Savannah Mart - Suneka,Supermarket,Kisii,Suneka,Key Account,2021-07-11,1095000,45,Active
+CUS0382,Chebet Kiosk 382,Kiosk,Nairobi,Embakasi,Micro,2024-04-28,20000,0,Active
+CUS0383,Kitchen Haven - Naivasha,Restaurant,Nakuru,Naivasha,Standard,2023-07-09,130000,7,Active
+CUS0384,Kibanda cha Otieno,Retail Shop,Nairobi,Westlands,Standard,2022-06-08,145000,7,Active
+CUS0385,Duka la Mwangi,Retail Shop,Nakuru,Nakuru Town,Standard,2022-03-12,100000,0,Active
+CUS0386,Chapati Corner - Nyali,Restaurant,Mombasa,Nyali,Standard,2024-05-06,205000,14,Active
+CUS0387,Kibanda cha Rotich,Retail Shop,Machakos,Mlolongo,Standard,2023-02-20,95000,14,On Hold
+CUS0388,Duka la Otieno,Retail Shop,Uasin Gishu,Eldoret Town,Standard,2023-09-25,145000,7,Active
+CUS0389,Kibanda cha Chebet,Retail Shop,Nairobi,Westlands,Standard,2021-09-08,115000,14,On Hold
+CUS0390,Mwangaza Distributors Ltd,Wholesaler,Uasin Gishu,Eldoret Town,Strategic,2021-03-25,1400000,60,Inactive
+CUS0391,Kenya Fresh Wholesalers Ltd,Wholesaler,Mombasa,Nyali,Strategic,2023-12-01,580000,30,Active
+CUS0392,Bahari Bites - Naivasha,Restaurant,Nakuru,Naivasha,Standard,2022-05-24,110000,14,Active
+CUS0393,Duka la Kiprop,Retail Shop,Kiambu,Ruiru,Standard,2023-12-14,135000,0,Active
+CUS0394,Kibanda cha Maina,Retail Shop,Kisumu,Kisumu Town,Standard,2023-01-21,80000,7,Inactive
+CUS0395,Savannah Mart Nyali - Nyali,Supermarket,Mombasa,Nyali,Key Account,2020-12-07,530000,60,Inactive
+CUS0396,Duka la Wambua,Retail Shop,Kiambu,Kiambu Town,Standard,2022-10-27,100000,7,Active
+CUS0397,Kibanda cha Maina,Retail Shop,Nyeri,Karatina,Standard,2022-01-26,135000,0,Active
+CUS0398,Duka la Atieno,Retail Shop,Mombasa,Mombasa Island,Standard,2023-08-20,105000,7,Active
+CUS0399,Sizzle Grill - Kisumu Town,Restaurant,Kisumu,Kisumu Town,Standard,2022-01-13,160000,7,Active
+CUS0400,Mama Pima Restaurant - Kiambu Town,Restaurant,Kiambu,Kiambu Town,Standard,2023-01-07,165000,14,On Hold
+CUS0401,Duka la Achieng,Retail Shop,Machakos,Mlolongo,Standard,2020-11-12,85000,14,Active
+CUS0402,Kibanda cha Njoroge,Retail Shop,Nyeri,Othaya,Standard,2021-04-05,85000,14,Active
+CUS0403,Duka la Njoroge,Retail Shop,Mombasa,Likoni,Standard,2020-11-21,35000,0,Inactive
+CUS0404,Makena Wholesale Ltd,Wholesaler,Nyeri,Othaya,Strategic,2022-09-11,700000,30,Active
+CUS0405,Mutua Kiosk 405,Kiosk,Machakos,Machakos Town,Micro,2022-12-09,20000,0,Active
+CUS0406,Sizzle Grill Turbo - Turbo,Restaurant,Uasin Gishu,Turbo,Standard,2020-10-03,230000,30,Active
+CUS0407,Chapati Corner - Kibera,Restaurant,Nairobi,Kibera,Standard,2020-12-17,220000,30,Active
+CUS0408,Wambua Kiosk 408,Kiosk,Nakuru,Nakuru Town,Micro,2019-09-07,10000,0,Active
+CUS0409,Duka la Kamau,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2019-03-27,150000,14,On Hold
+CUS0410,Kibanda cha Atieno,Retail Shop,Kisii,Suneka,Standard,2023-01-03,100000,14,Active
+CUS0411,Kibanda cha Otieno,Retail Shop,Nyeri,Karatina,Standard,2021-07-26,145000,0,Active
+CUS0412,Pwani Trading Co Ltd Likoni,Wholesaler,Mombasa,Likoni,Strategic,2020-12-03,1000000,60,On Hold
+CUS0413,Mwangaza Distributors Ltd,Wholesaler,Nyeri,Nyeri Town,Strategic,2023-08-02,910000,60,Active
+CUS0414,Bahari Bites - Kondele,Restaurant,Kisumu,Kondele,Standard,2023-02-18,150000,30,Active
+CUS0415,Nyama Choma Spot Othaya - Othaya,Restaurant,Nyeri,Othaya,Standard,2019-08-06,75000,7,Active
+CUS0416,Pwani Trading Co Ltd Turbo,Wholesaler,Uasin Gishu,Turbo,Strategic,2020-09-23,1205000,30,On Hold
+CUS0417,Kibanda cha Kerubo,Retail Shop,Machakos,Athi River,Standard,2022-06-24,50000,7,Active
+CUS0418,Duka la Kamau,Retail Shop,Nakuru,Nakuru Town,Standard,2023-10-13,75000,7,Active
+CUS0419,Kibanda cha Wanjiru,Retail Shop,Nyeri,Othaya,Standard,2023-10-23,55000,14,Active
+CUS0420,Duka la Atieno,Retail Shop,Kisumu,Kisumu Town,Standard,2020-11-05,50000,0,Active
+CUS0421,Kibanda cha Maina,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2019-04-19,150000,0,Active
+CUS0422,Makena Wholesale Ltd Molo,Wholesaler,Nakuru,Molo,Strategic,2021-10-12,1390000,30,Active
+CUS0423,Pwani Trading Co Ltd Kipkelion,Wholesaler,Kericho,Kipkelion,Strategic,2020-03-08,1310000,45,Active
+CUS0424,Jacaranda Hotel - Kericho Town,Hotel,Kericho,Kericho Town,Key Account,2023-05-25,505000,45,Active
+CUS0425,Kibanda cha Chebet,Retail Shop,Machakos,Machakos Town,Standard,2020-10-08,35000,14,Active
+CUS0426,Kibanda cha Mwangi,Retail Shop,Uasin Gishu,Turbo,Standard,2020-08-23,110000,7,On Hold
+CUS0427,Kibanda cha Mutua,Retail Shop,Machakos,Athi River,Standard,2021-11-30,105000,0,Inactive
+CUS0428,Savannah Inn Kericho - Kericho Town,Hotel,Kericho,Kericho Town,Key Account,2023-08-12,890000,45,Active
+CUS0429,Duka la Otieno,Retail Shop,Nairobi,Kasarani,Standard,2020-08-04,145000,14,On Hold
+CUS0430,Kibanda cha Mutua,Retail Shop,Kisii,Suneka,Standard,2019-03-11,45000,7,Active
+CUS0431,Duka la Odhiambo,Retail Shop,Mombasa,Mombasa Island,Standard,2024-04-05,115000,14,Active
+CUS0432,Duka la Kiprop,Retail Shop,Kisii,Nyamache,Standard,2022-07-08,95000,14,Active
+CUS0433,Pearl Coast Hotel - Burnt Forest,Hotel,Uasin Gishu,Burnt Forest,Key Account,2022-01-18,555000,45,Active
+CUS0434,Duka la Odhiambo,Retail Shop,Mombasa,Likoni,Standard,2019-12-15,95000,0,Active
+CUS0435,Upendo Supermarket Turbo - Turbo,Supermarket,Uasin Gishu,Turbo,Key Account,2020-09-12,560000,30,Active
+CUS0436,Golden Acacia Hotel Kericho - Kericho Town,Hotel,Kericho,Kericho Town,Key Account,2020-02-06,670000,45,Active
+CUS0437,Duka la Kamau,Retail Shop,Mombasa,Likoni,Standard,2020-08-14,100000,14,Active
+CUS0438,Kamau Kiosk 438,Kiosk,Kiambu,Kiambu Town,Micro,2021-03-22,25000,0,On Hold
+CUS0439,Pearl Coast Hotel - Nyali,Hotel,Mombasa,Nyali,Key Account,2021-05-24,735000,45,Active
+CUS0440,Jiko Eats - Likoni,Restaurant,Mombasa,Likoni,Standard,2021-11-21,140000,30,Active
+CUS0441,Lake Traders Ltd,Wholesaler,Mombasa,Mombasa Island,Strategic,2024-01-28,785000,60,Active
+CUS0442,Achieng Kiosk 442,Kiosk,Mombasa,Likoni,Micro,2022-09-24,20000,0,Active
+CUS0443,Lake Traders Ltd,Wholesaler,Kisumu,Kisumu Town,Strategic,2019-09-13,1335000,45,Active
+CUS0444,Duka la Otieno,Retail Shop,Kiambu,Ruiru,Standard,2024-03-18,65000,0,Active
+CUS0445,Kibanda cha Wanjiru,Retail Shop,Mombasa,Likoni,Standard,2023-04-22,70000,14,Active
+CUS0446,Kibanda cha Chebet,Retail Shop,Nyeri,Karatina,Standard,2022-06-02,50000,14,Active
+CUS0447,Savannah Inn Molo - Molo,Hotel,Nakuru,Molo,Key Account,2023-04-05,550000,45,Active
+CUS0448,Kitchen Haven Athi - Athi River,Restaurant,Machakos,Athi River,Standard,2021-03-24,95000,14,Active
+CUS0449,Kenya Fresh Wholesalers Ltd,Wholesaler,Kisumu,Ahero,Strategic,2021-12-04,990000,45,Active
+CUS0450,Chebet Kiosk 450,Kiosk,Uasin Gishu,Eldoret Town,Micro,2023-04-18,10000,0,Active
+CUS0451,Wambua Kiosk 451,Kiosk,Nakuru,Molo,Micro,2020-05-22,5000,0,Active
+CUS0452,Mwangaza Distributors Ltd,Wholesaler,Nyeri,Nyeri Town,Strategic,2024-01-05,945000,60,Active
+CUS0453,Wanjiru Kiosk 453,Kiosk,Nyeri,Nyeri Town,Micro,2020-12-10,20000,0,Inactive
+CUS0454,Achieng Kiosk 454,Kiosk,Machakos,Machakos Town,Micro,2019-02-06,15000,0,Active
+CUS0455,Jiko Eats - Mlolongo,Restaurant,Machakos,Mlolongo,Standard,2019-11-10,235000,30,Active
+CUS0456,Duka la Odhiambo,Retail Shop,Nairobi,Westlands,Standard,2021-10-09,140000,7,Active
+CUS0457,Kibanda cha Otieno,Retail Shop,Mombasa,Nyali,Standard,2022-05-29,75000,7,On Hold
+CUS0458,Lakeview Lodge Nakuru - Nakuru Town,Hotel,Nakuru,Nakuru Town,Key Account,2021-09-16,765000,30,Active
+CUS0459,Duka la Atieno,Retail Shop,Kiambu,Kiambu Town,Standard,2020-03-15,125000,7,Active
+CUS0460,Pearl Coast Hotel Ahero - Ahero,Hotel,Kisumu,Ahero,Key Account,2020-12-04,630000,30,Active
+CUS0461,Kibanda cha Otieno,Retail Shop,Nairobi,Kasarani,Standard,2024-05-07,145000,7,Active
+CUS0462,Duka la Njoroge,Retail Shop,Kericho,Kipkelion,Standard,2021-06-26,95000,0,Active
+CUS0463,Kibanda cha Achieng,Retail Shop,Kericho,Litein,Standard,2023-12-15,125000,0,Active
+CUS0464,Kibanda cha Njoroge,Retail Shop,Kisumu,Kisumu Town,Standard,2022-04-19,75000,0,Active
+CUS0465,Wanjiru Kiosk 465,Kiosk,Kericho,Kipkelion,Micro,2022-04-29,15000,0,Inactive
+CUS0466,Kibanda cha Odhiambo,Retail Shop,Mombasa,Nyali,Standard,2022-10-11,95000,0,Active
+CUS0467,Komarock Express Supermarket - Naivasha,Supermarket,Nakuru,Naivasha,Key Account,2023-06-15,1090000,45,Active
+CUS0468,Upendo Supermarket Nairobi - Nairobi CBD,Supermarket,Nairobi,Nairobi CBD,Key Account,2021-06-06,845000,45,Active
+CUS0469,Kibanda cha Otieno,Retail Shop,Nairobi,Nairobi CBD,Standard,2023-10-02,90000,14,Active
+CUS0470,Duka la Wambua,Retail Shop,Kiambu,Kiambu Town,Standard,2021-10-27,60000,7,Active
+CUS0471,Sunrise Traders Ltd Kisumu,Wholesaler,Kisumu,Kisumu Town,Strategic,2020-02-29,1385000,30,Active
+CUS0472,Duka la Achieng,Retail Shop,Kericho,Litein,Standard,2021-04-23,135000,0,Active
+CUS0473,Bahari Bites Machakos - Machakos Town,Restaurant,Machakos,Machakos Town,Standard,2023-10-06,140000,14,Inactive
+CUS0474,Highlands Hotel Kisumu - Kisumu Town,Hotel,Kisumu,Kisumu Town,Key Account,2021-12-01,480000,30,Active
+CUS0475,Bahari Bites - Molo,Restaurant,Nakuru,Molo,Standard,2023-11-26,120000,30,Active
+CUS0476,Maina Kiosk 476,Kiosk,Nakuru,Nakuru Town,Micro,2021-11-01,20000,0,Active
+CUS0477,Njoroge Kiosk 477,Kiosk,Machakos,Mlolongo,Micro,2024-01-14,15000,0,Active
+CUS0478,Bahari Bites - Molo,Restaurant,Nakuru,Molo,Standard,2019-05-07,75000,30,Active
+CUS0479,Kibanda cha Otieno,Retail Shop,Nakuru,Naivasha,Standard,2021-07-08,40000,0,Inactive
+CUS0480,Kibanda cha Wambua,Retail Shop,Kericho,Litein,Standard,2023-07-05,40000,0,Active
+CUS0481,Duka la Otieno,Retail Shop,Nakuru,Naivasha,Standard,2019-10-04,70000,0,Active
+CUS0482,Sizzle Grill Litein - Litein,Restaurant,Kericho,Litein,Standard,2022-03-22,60000,14,Active
+CUS0483,Bahari Bites Nyeri - Nyeri Town,Restaurant,Nyeri,Nyeri Town,Standard,2023-09-28,175000,14,Active
+CUS0484,Duka la Odhiambo,Retail Shop,Uasin Gishu,Burnt Forest,Standard,2023-12-19,40000,0,Active
+CUS0485,Wambua Kiosk 485,Kiosk,Kericho,Kericho Town,Micro,2021-01-09,15000,0,Active
+CUS0486,Sizzle Grill - Nakuru Town,Restaurant,Nakuru,Nakuru Town,Standard,2022-06-21,220000,7,Inactive
+CUS0487,Golden Acacia Hotel Kipkelion - Kipkelion,Hotel,Kericho,Kipkelion,Key Account,2023-09-06,460000,30,Active
+CUS0488,Kibanda cha Mwangi,Retail Shop,Nakuru,Naivasha,Standard,2020-01-17,85000,7,Active
+CUS0489,Makena Wholesale Ltd,Wholesaler,Kiambu,Thika,Strategic,2024-06-21,1190000,30,Inactive
+CUS0490,Rafiki Superstore - Mombasa Island,Supermarket,Mombasa,Mombasa Island,Key Account,2022-10-16,1100000,60,Active
+CUS0491,Mutua Kiosk 491,Kiosk,Kericho,Kericho Town,Micro,2022-02-17,15000,0,Active
+CUS0492,Makena Wholesale Ltd,Wholesaler,Kisumu,Kisumu Town,Strategic,2020-07-20,585000,30,Active
+CUS0493,Kibanda cha Kiprop,Retail Shop,Mombasa,Likoni,Standard,2022-12-21,70000,14,Active
+CUS0494,Komarock Express Supermarket Litein - Litein,Supermarket,Kericho,Litein,Key Account,2020-06-03,670000,60,Active
+CUS0495,Duka la Kiprop,Retail Shop,Nairobi,Kasarani,Standard,2023-05-06,65000,7,Active
+CUS0496,Mama Pima Restaurant Kondele - Kondele,Restaurant,Kisumu,Kondele,Standard,2020-06-06,200000,7,Active
+CUS0497,Mama Mboga Supermarket - Litein,Supermarket,Kericho,Litein,Key Account,2023-02-04,845000,45,Active
+CUS0498,Savannah Inn Burnt - Burnt Forest,Hotel,Uasin Gishu,Burnt Forest,Key Account,2023-11-29,560000,30,Active
+CUS0499,Maina Kiosk 499,Kiosk,Nyeri,Nyeri Town,Micro,2021-07-06,20000,0,Active
+CUS0500,Duka la Achieng,Retail Shop,Nairobi,Westlands,Standard,2023-09-24,35000,7,Active

@@ -1,0 +1,9 @@
+"vehicle_id","registration_number","vehicle_type","total_deliveries","total_delivery_cost","average_delivery_cost","total_distance_km"
+"VEH002","KCB 785D","Light Truck",625,1379167.84,2206.67,15963.10
+"VEH001","KCA 412B","Light Truck",590,1321764.33,2240.28,15590.90
+"VEH007","KDB 630J","Van",596,1315070.55,2206.49,15525.50
+"VEH003","KBX 203H","Medium Truck",565,1277755.61,2261.51,14907.20
+"VEH010","KDD 009R","Pickup",594,1272299.93,2141.92,14954.30
+"VEH004","KCC 561F","Medium Truck",580,1224696.67,2111.55,14436.10
+"VEH009","KDC 856P","Light Truck",553,1221139.98,2208.21,14378.30
+"VEH006","KDA 118G","Van",558,1181805.98,2117.93,13976.60

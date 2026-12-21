@@ -1,0 +1,79 @@
+
+-- =====================================================
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 06_delivery_analysis.sql
+-- PURPOSE: Analyse delivery performance and costs
+-- DATABASE: distribution_intelligence
+-- =====================================================
+
+-- BUSINESS QUESTION 1:
+-- What is the overall delivery performance?
+
+SELECT
+    COUNT(*) AS total_deliveries,
+    COUNT(*) FILTER (
+        WHERE actual_delivery_date <= expected_delivery_date
+    ) AS on_time_deliveries,
+    COUNT(*) FILTER (
+        WHERE actual_delivery_date > expected_delivery_date
+    ) AS late_deliveries,
+    ROUND(
+        COUNT(*) FILTER (
+            WHERE actual_delivery_date <= expected_delivery_date
+        ) * 100.0 /
+        NULLIF(COUNT(*) FILTER (
+            WHERE actual_delivery_date IS NOT NULL
+        ), 0),
+        2
+    ) AS on_time_delivery_percentage
+FROM deliveries;
+
+
+-- BUSINESS QUESTION 2:
+-- Which vehicles have the highest delivery costs?
+
+SELECT
+    v.vehicle_id,
+    v.registration_number,
+    COUNT(d.delivery_id) AS total_deliveries,
+    SUM(d.delivery_cost) AS total_delivery_cost,
+    ROUND(AVG(d.delivery_cost), 2) AS average_delivery_cost
+FROM deliveries d
+JOIN vehicles v
+    ON d.vehicle_id = v.vehicle_id
+GROUP BY v.vehicle_id, v.registration_number
+ORDER BY total_delivery_cost DESC;
+
+
+-- BUSINESS QUESTION 3:
+-- Which deliveries experienced the longest delays?
+
+SELECT
+    delivery_id,
+    order_id,
+    expected_delivery_date,
+    actual_delivery_date,
+    actual_delivery_date - expected_delivery_date
+        AS delay_days,
+    delivery_status
+FROM deliveries
+WHERE actual_delivery_date > expected_delivery_date
+ORDER BY delay_days DESC;
+
+
+-- BUSINESS QUESTION 4:
+-- What is the total delivery distance and cost?
+
+SELECT
+    COUNT(*) AS total_deliveries,
+    SUM(delivery_distance_km) AS total_distance_km,
+    SUM(delivery_cost) AS total_delivery_cost,
+    ROUND(
+        SUM(delivery_cost) /
+        NULLIF(SUM(delivery_distance_km), 0),
+        2
+    ) AS cost_per_km
+FROM deliveries;
+
+
+-- END OF DELIVERY ANALYSIS

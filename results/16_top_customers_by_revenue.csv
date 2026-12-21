@@ -1,0 +1,21 @@
+"customer_id","customer_name","county","customer_segment","total_orders","total_order_value","average_order_value"
+"CUS0123","Lake Traders Ltd Karatina","Nyeri","Strategic",24,1017034.14,42376.42
+"CUS0022","Pwani Trading Co Ltd","Nakuru","Strategic",23,943925.28,41040.23
+"CUS0412","Pwani Trading Co Ltd Likoni","Mombasa","Strategic",20,909528.12,45476.41
+"CUS0492","Makena Wholesale Ltd","Kisumu","Strategic",20,902220.24,45111.01
+"CUS0416","Pwani Trading Co Ltd Turbo","Uasin Gishu","Strategic",24,879670.98,36652.96
+"CUS0063","Lake Traders Ltd","Nyeri","Strategic",20,835205.64,41760.28
+"CUS0361","Kenya Fresh Wholesalers Ltd Embakasi","Nairobi","Strategic",21,823948.44,39235.64
+"CUS0202","Makena Wholesale Ltd","Machakos","Strategic",16,820262.04,51266.38
+"CUS0377","Makena Wholesale Ltd","Machakos","Strategic",20,809709.36,40485.47
+"CUS0170","Makena Wholesale Ltd Kasarani","Nairobi","Strategic",19,786803.40,41410.71
+"CUS0452","Mwangaza Distributors Ltd","Nyeri","Strategic",18,771216.24,42845.35
+"CUS0165","Lake Traders Ltd","Kisumu","Strategic",18,767480.76,42637.82
+"CUS0449","Kenya Fresh Wholesalers Ltd","Kisumu","Strategic",18,743078.76,41282.15
+"CUS0246","Kenya Fresh Wholesalers Ltd","Nairobi","Strategic",19,725540.52,38186.34
+"CUS0471","Sunrise Traders Ltd Kisumu","Kisumu","Strategic",17,720768.72,42398.16
+"CUS0316","Sunrise Traders Ltd","Nairobi","Strategic",15,697553.52,46503.57
+"CUS0234","Mwangaza Distributors Ltd","Kericho","Strategic",15,684031.14,45602.08
+"CUS0320","Lake Traders Ltd","Kiambu","Strategic",16,668806.80,41800.43
+"CUS0422","Makena Wholesale Ltd Molo","Nakuru","Strategic",16,662696.40,41418.53
+"CUS0159","Mwangaza Distributors Ltd Nyamache","Kisii","Strategic",15,652911.42,43527.43

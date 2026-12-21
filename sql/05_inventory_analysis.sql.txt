@@ -1,0 +1,85 @@
+
+-- =====================================================
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 05_inventory_analysis.sql
+-- PURPOSE: Analyse inventory movements and stock losses
+-- DATABASE: distribution_intelligence
+-- =====================================================
+
+-- BUSINESS QUESTION 1:
+-- What types of inventory movements are recorded?
+
+SELECT
+    movement_type,
+    COUNT(*) AS total_movements,
+    SUM(quantity) AS total_quantity
+FROM inventory_movements
+GROUP BY movement_type
+ORDER BY total_quantity DESC;
+
+
+-- BUSINESS QUESTION 2:
+-- Which products have the highest recorded damaged or lost stock?
+
+SELECT
+    p.product_id,
+    p.product_name,
+    SUM(im.quantity) AS recorded_loss_quantity
+FROM inventory_movements im
+JOIN products p
+    ON im.product_id = p.product_id
+WHERE LOWER(im.movement_type) IN ('damaged', 'lost', 'loss')
+GROUP BY p.product_id, p.product_name
+ORDER BY recorded_loss_quantity DESC;
+
+
+-- BUSINESS QUESTION 3:
+-- Which products have the highest stock received?
+
+SELECT
+    p.product_id,
+    p.product_name,
+    SUM(im.quantity) AS total_stock_received
+FROM inventory_movements im
+JOIN products p
+    ON im.product_id = p.product_id
+WHERE LOWER(im.movement_type) IN ('purchase', 'received', 'in')
+GROUP BY p.product_id, p.product_name
+ORDER BY total_stock_received DESC;
+
+
+-- BUSINESS QUESTION 4:
+-- How many products are below their reorder levels?
+-- Note: This uses recorded net inventory movements.
+-- It is not a substitute for a verified physical stock count.
+
+WITH stock_summary AS (
+    SELECT
+        product_id,
+        SUM(
+            CASE
+                WHEN LOWER(movement_type) IN
+                     ('purchase', 'received', 'in')
+                    THEN quantity
+                WHEN LOWER(movement_type) IN
+                     ('sale', 'sold', 'out', 'damaged', 'lost', 'loss')
+                    THEN -quantity
+                ELSE 0
+            END
+        ) AS estimated_stock
+    FROM inventory_movements
+    GROUP BY product_id
+)
+SELECT
+    p.product_id,
+    p.product_name,
+    COALESCE(s.estimated_stock, 0) AS estimated_stock,
+    p.reorder_level
+FROM products p
+LEFT JOIN stock_summary s
+    ON p.product_id = s.product_id
+WHERE COALESCE(s.estimated_stock, 0) < p.reorder_level
+ORDER BY estimated_stock ASC;
+
+
+-- END OF INVENTORY ANALYSIS

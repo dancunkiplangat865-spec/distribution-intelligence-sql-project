@@ -1,0 +1,21 @@
+"product_id","product_name","brand","category","total_quantity_sold","total_revenue","total_profit"
+"PRD012","Mineral Water 5L","Kilele Spring","Bottled Water",35796,4591532.40,1548872.40
+"PRD003","Cola 2L PET","FizzKing","Carbonated Soft Drink",27678,4101084.00,1388640.00
+"PRD002","Cola 1L PET","FizzKing","Carbonated Soft Drink",30258,2837659.50,961663.50
+"PRD006","Orange Soda 1L PET","Sunrise Fizz","Carbonated Soft Drink",29048,2642596.96,899716.96
+"PRD016","Mango Juice 1L","Tamu Fruits","Fruit Juice",20358,2507145.00,919221.00
+"PRD021","Energy Drink 500ml PET","Thunderbolt","Energy Drink",16344,2417148.00,864468.00
+"PRD018","Orange Juice 1L","Citrus Gold","Fruit Juice",17958,2396547.00,870117.00
+"PRD028","Sparkling Apple 330ml","Jabali","Carbonated Soft Drink",29728,2111277.60,803245.60
+"PRD019","Pineapple Juice 1L","Citrus Gold","Fruit Juice",15500,1995944.60,724944.60
+"PRD020","Energy Drink 250ml Can","Thunderbolt","Energy Drink",17266,1871579.60,749289.60
+"PRD029","Cola Zero 500ml PET","FizzKing","Carbonated Soft Drink",28790,1763601.16,640791.16
+"PRD001","Cola 500ml PET","FizzKing","Carbonated Soft Drink",28694,1699068.00,608696.00
+"PRD005","Orange Soda 500ml PET","Sunrise Fizz","Carbonated Soft Drink",30638,1663194.50,560226.50
+"PRD004","Lemon Lime 500ml PET","FizzKing","Carbonated Soft Drink",28600,1639527.76,581327.76
+"PRD007","Ginger Ale 330ml Can","Jabali","Carbonated Soft Drink",23726,1638723.80,571053.80
+"PRD014","Spring Water 1.5L","Mlima Pure","Bottled Water",34442,1633545.60,600285.60
+"PRD011","Mineral Water 1.5L","Kilele Spring","Bottled Water",36006,1598386.50,590218.50
+"PRD017","Passion Juice 500ml","Tamu Fruits","Fruit Juice",21798,1459995.36,588075.36
+"PRD013","Spring Water 500ml","Mlima Pure","Bottled Water",38420,1063477.52,487177.52
+"PRD015","Mango Juice 300ml","Tamu Fruits","Fruit Juice",19316,1048430.90,430318.90

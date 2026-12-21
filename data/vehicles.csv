@@ -1,0 +1,11 @@
+vehicle_id,registration_number,vehicle_type,carrying_capacity,fuel_type,purchase_year,vehicle_status
+VEH001,KCA 412B,Light Truck,1500,Diesel,2019,Active
+VEH002,KCB 785D,Light Truck,1500,Diesel,2020,Active
+VEH003,KBX 203H,Medium Truck,3000,Diesel,2018,Active
+VEH004,KCC 561F,Medium Truck,3500,Diesel,2021,Active
+VEH005,KBZ 947A,Pickup,1000,Diesel,2017,Under Maintenance
+VEH006,KDA 118G,Van,800,Petrol,2022,Active
+VEH007,KDB 630J,Van,900,Petrol,2021,Active
+VEH008,KCD 274M,Medium Truck,3000,Diesel,2016,Retired
+VEH009,KDC 856P,Light Truck,1800,Diesel,2023,Active
+VEH010,KDD 009R,Pickup,1000,Petrol,2020,Active

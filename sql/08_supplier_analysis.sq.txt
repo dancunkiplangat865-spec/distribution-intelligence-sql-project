@@ -1,0 +1,77 @@
+
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 08_supplier_analysis.sql
+-- PURPOSE: Analyse supplier performance
+-- DATABASE: distribution_intelligence
+
+
+-- Q1. Supplier performance overview
+
+SELECT
+    s.supplier_id,
+    s.supplier_name,
+    s.county,
+    s.supplier_category,
+    COUNT(sr.receipt_id) AS total_receipts,
+    SUM(sr.quantity_ordered) AS total_quantity_ordered,
+    SUM(sr.quantity_received) AS total_quantity_received,
+    SUM(sr.quantity_ordered - sr.quantity_received) AS quantity_shortfall
+FROM suppliers s
+LEFT JOIN supplier_receipts sr
+    ON s.supplier_id = sr.supplier_id
+GROUP BY
+    s.supplier_id,
+    s.supplier_name,
+    s.county,
+    s.supplier_category
+ORDER BY quantity_shortfall DESC;
+
+
+-- Q2. Suppliers with the highest quantity shortfall
+
+SELECT
+    s.supplier_name,
+    COUNT(sr.receipt_id) AS total_receipts,
+    SUM(sr.quantity_ordered) AS quantity_ordered,
+    SUM(sr.quantity_received) AS quantity_received,
+    SUM(sr.quantity_ordered - sr.quantity_received) AS quantity_shortfall
+FROM suppliers s
+JOIN supplier_receipts sr
+    ON s.supplier_id = sr.supplier_id
+GROUP BY s.supplier_name
+HAVING SUM(sr.quantity_ordered - sr.quantity_received) > 0
+ORDER BY quantity_shortfall DESC;
+
+
+-- Q3. Supplier delivery delays
+
+SELECT
+    s.supplier_name,
+    sr.receipt_id,
+    sr.expected_receipt_date,
+    sr.actual_receipt_date,
+    sr.actual_receipt_date - sr.expected_receipt_date AS delay_days,
+    sr.receipt_status
+FROM supplier_receipts sr
+JOIN suppliers s
+    ON sr.supplier_id = s.supplier_id
+WHERE sr.actual_receipt_date > sr.expected_receipt_date
+ORDER BY delay_days DESC;
+
+
+-- Q4. Supplier purchase cost analysis
+
+SELECT
+    s.supplier_name,
+    COUNT(sr.receipt_id) AS total_receipts,
+    SUM(sr.quantity_received) AS total_quantity_received,
+    ROUND(
+        SUM(sr.quantity_received * sr.unit_purchase_cost),
+        2
+    ) AS total_purchase_value,
+    ROUND(AVG(sr.unit_purchase_cost), 2) AS average_unit_purchase_cost
+FROM suppliers s
+JOIN supplier_receipts sr
+    ON s.supplier_id = sr.supplier_id
+GROUP BY s.supplier_name
+ORDER BY total_purchase_value DESC;

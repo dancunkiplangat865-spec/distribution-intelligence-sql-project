@@ -1,0 +1,500 @@
+"customer_id","customer_name","total_orders","total_order_value","outstanding_balance"
+"CUS0247","Makena Wholesale Ltd",17,849190.74,454859.92
+"CUS0319","Kenya Fresh Wholesalers Ltd",17,982763.34,433970.70
+"CUS0123","Lake Traders Ltd Karatina",24,1254903.66,431911.92
+"CUS0022","Pwani Trading Co Ltd",23,1165700.28,423797.46
+"CUS0303","Pwani Trading Co Ltd",9,710698.38,421238.10
+"CUS0471","Sunrise Traders Ltd Kisumu",17,1059687.72,407475.12
+"CUS0377","Makena Wholesale Ltd",20,1101415.08,376061.64
+"CUS0170","Makena Wholesale Ltd Kasarani",19,871386.00,315435.36
+"CUS0449","Kenya Fresh Wholesalers Ltd",18,885020.46,313150.67
+"CUS0246","Kenya Fresh Wholesalers Ltd",19,838786.20,311098.20
+"CUS0452","Mwangaza Distributors Ltd",18,1062470.10,310103.87
+"CUS0412","Pwani Trading Co Ltd Likoni",20,1089896.34,308865.04
+"CUS0390","Mwangaza Distributors Ltd",13,659436.90,305159.23
+"CUS0234","Mwangaza Distributors Ltd",15,801699.54,304180.80
+"CUS0344","Pwani Trading Co Ltd Machakos",14,587802.36,301531.78
+"CUS0240","Upendo Supermarket Burnt - Burnt Forest",29,569199.72,297173.52
+"CUS0063","Lake Traders Ltd",20,948983.64,269390.34
+"CUS0422","Makena Wholesale Ltd Molo",16,885043.56,266990.22
+"CUS0130","Upendo Supermarket - Kondele",25,619496.88,266225.64
+"CUS0492","Makena Wholesale Ltd",20,1069061.16,264044.40
+"CUS0100","Pwani Trading Co Ltd",11,643033.92,242482.50
+"CUS0497","Mama Mboga Supermarket - Litein",20,435880.92,237741.44
+"CUS0494","Komarock Express Supermarket Litein - Litein",26,529581.42,230833.06
+"CUS0316","Sunrise Traders Ltd",15,802516.02,225107.94
+"CUS0091","Rafiki Superstore - Kondele",27,513388.50,221001.43
+"CUS0203","Makena Wholesale Ltd Nyamache",14,638538.42,215466.42
+"CUS0108","Rafiki Superstore Kisii - Kisii Town",18,499664.04,213366.67
+"CUS0202","Makena Wholesale Ltd",16,820262.04,203840.76
+"CUS0328","Sunrise Traders Ltd",14,746989.32,201074.40
+"CUS0165","Lake Traders Ltd",18,827929.50,200620.38
+"CUS0114","Savannah Mart - Kondele",32,737013.96,197078.19
+"CUS0122","Mwangaza Distributors Ltd",15,569012.40,194092.96
+"CUS0293","Kenya Fresh Wholesalers Ltd",16,671581.14,189935.84
+"CUS0467","Komarock Express Supermarket - Naivasha",18,419659.68,185370.74
+"CUS0413","Mwangaza Distributors Ltd",14,529683.30,178912.85
+"CUS0320","Lake Traders Ltd",16,701375.52,178339.34
+"CUS0416","Pwani Trading Co Ltd Turbo",24,917140.68,175266.06
+"CUS0128","Lake Traders Ltd Nyeri",9,611130.06,152649.00
+"CUS0159","Mwangaza Distributors Ltd Nyamache",15,652911.42,147234.96
+"CUS0338","Upendo Supermarket - Nyeri Town",21,323288.40,145589.88
+"CUS0006","Pwani Trading Co Ltd",15,635635.68,144980.39
+"CUS0031","Pwani Trading Co Ltd",14,570031.32,143125.20
+"CUS0435","Upendo Supermarket Turbo - Turbo",22,426818.28,138061.08
+"CUS0391","Kenya Fresh Wholesalers Ltd",16,672237.00,133369.98
+"CUS0436","Golden Acacia Hotel Kericho - Kericho Town",18,231416.34,128122.34
+"CUS0188","Upendo Supermarket Ruiru - Ruiru",24,482923.98,127029.84
+"CUS0041","Sunrise Traders Ltd",11,549952.32,124219.32
+"CUS0064","Upendo Supermarket - Kisii Town",19,305453.22,120405.48
+"CUS0221","Pearl Coast Hotel Mombasa - Mombasa Island",12,238071.66,119324.16
+"CUS0109","Rafiki Superstore Kericho - Kericho Town",23,486391.32,117471.00
+"CUS0443","Lake Traders Ltd",8,268078.98,114872.70
+"CUS0131","Baraka Foods Mart - Mlolongo",18,355736.88,107682.21
+"CUS0112","Neema Supermarket - Burnt Forest",8,144347.82,101471.52
+"CUS0381","Savannah Mart - Suneka",14,256593.24,100806.00
+"CUS0364","Savannah Mart Nyeri - Nyeri Town",10,203426.52,99985.98
+"CUS0404","Makena Wholesale Ltd",10,481899.48,99636.00
+"CUS0441","Lake Traders Ltd",11,340134.60,97004.83
+"CUS0423","Pwani Trading Co Ltd Kipkelion",9,334620.30,91806.00
+"CUS0036","Savannah Mart - Nyali",20,372117.78,91269.84
+"CUS0490","Rafiki Superstore - Mombasa Island",21,376485.36,89553.00
+"CUS0039","Baraka Foods Mart Nakuru - Nakuru Town",15,289134.78,85742.10
+"CUS0065","Pearl Coast Hotel - Nairobi CBD",16,177604.92,79566.24
+"CUS0051","Komarock Express Supermarket - Nyeri Town",22,381732.90,79029.48
+"CUS0361","Kenya Fresh Wholesalers Ltd Embakasi",21,839932.44,78918.24
+"CUS0468","Upendo Supermarket Nairobi - Nairobi CBD",19,287562.00,76911.84
+"CUS0110","Rift Valley Lodge Kondele - Kondele",12,138127.02,69144.12
+"CUS0487","Golden Acacia Hotel Kipkelion - Kipkelion",14,146599.02,67875.90
+"CUS0324","Rift Valley Lodge - Litein",15,172249.68,65167.32
+"CUS0424","Jacaranda Hotel - Kericho Town",15,159887.58,65118.65
+"CUS0448","Kitchen Haven Athi - Athi River",17,122514.00,63708.00
+"CUS0198","Pearl Coast Hotel - Embakasi",9,108270.90,58551.78
+"CUS0166","Nyama Choma Spot Nyamache - Nyamache",17,118788.00,51507.00
+"CUS0400","Mama Pima Restaurant - Kiambu Town",16,82980.00,50724.00
+"CUS0475","Bahari Bites - Molo",23,115962.00,50470.80
+"CUS0048","Sizzle Grill Mombasa - Mombasa Island",16,97950.00,49293.60
+"CUS0047","Mama Pima Restaurant - Nyeri Town",14,106986.00,48336.00
+"CUS0315","Lakeview Lodge - Suneka",21,202592.22,48217.32
+"CUS0406","Sizzle Grill Turbo - Turbo",22,137952.00,47378.40
+"CUS0439","Pearl Coast Hotel - Nyali",14,112154.22,45860.28
+"CUS0176","Sizzle Grill - Burnt Forest",18,101226.00,45440.40
+"CUS0144","Ugali House - Machakos Town",21,128418.00,44461.20
+"CUS0030","Ugali House - Nyali",10,76428.00,43500.00
+"CUS0015","Kitchen Haven Eldoret - Eldoret Town",12,87888.00,42780.00
+"CUS0160","Highlands Hotel Machakos - Machakos Town",21,223676.88,40752.00
+"CUS0056","Nyama Choma Spot - Nyamache",16,99072.00,39712.80
+"CUS0171","Duka la Wanjiru",22,102204.00,39636.00
+"CUS0455","Jiko Eats - Mlolongo",15,85596.00,39582.00
+"CUS0168","Ugali House Thika - Thika",10,74808.00,39273.00
+"CUS0334","Sizzle Grill - Ruiru",16,93228.00,39192.00
+"CUS0297","Kitchen Haven - Nyeri Town",17,92334.00,39043.20
+"CUS0242","Jiko Eats Molo - Molo",16,106242.00,39004.80
+"CUS0299","Kibanda cha Chebet",12,96672.00,38784.60
+"CUS0210","Mama Pima Restaurant Westlands - Westlands",17,101820.00,38710.80
+"CUS0169","Rift Valley Lodge Nyali - Nyali",9,107310.90,38064.24
+"CUS0496","Mama Pima Restaurant Kondele - Kondele",15,84696.00,37652.40
+"CUS0355","Bahari Bites - Kericho Town",6,60864.00,37404.00
+"CUS0019","Kitchen Haven - Mlolongo",16,87780.00,36540.00
+"CUS0352","Mama Pima Restaurant - Nairobi CBD",17,91092.00,36426.00
+"CUS0340","Duka la Njoroge",10,69330.00,35076.00
+"CUS0367","Pearl Coast Hotel - Kasarani",12,128584.20,34166.22
+"CUS0267","Kibanda cha Odhiambo",12,68148.00,33846.00
+"CUS0478","Bahari Bites - Molo",12,68574.00,33665.40
+"CUS0237","Jiko Eats - Kericho Town",10,53052.00,32671.20
+"CUS0164","Jacaranda Hotel Kericho - Kericho Town",12,126100.80,31460.40
+"CUS0195","Nyama Choma Spot - Nakuru Town",10,64212.00,30997.20
+"CUS0218","Duka la Otieno",14,58380.00,30551.40
+"CUS0426","Kibanda cha Mwangi",18,67512.00,30252.00
+"CUS0493","Kibanda cha Kiprop",9,41376.00,30030.00
+"CUS0440","Jiko Eats - Likoni",9,78666.00,29976.00
+"CUS0147","Duka la Chebet",14,61182.00,29940.00
+"CUS0097","Duka la Rotich",12,61818.00,29880.00
+"CUS0318","Duka la Wanjiru",11,59700.00,29700.00
+"CUS0129","Duka la Rotich",10,49236.00,29380.80
+"CUS0241","Savannah Mart - Kisumu Town",17,271727.16,29266.08
+"CUS0415","Nyama Choma Spot Othaya - Othaya",15,60390.00,28584.00
+"CUS0459","Duka la Atieno",12,47106.00,28299.00
+"CUS0146","Mama Pima Restaurant - Litein",8,51276.00,28212.00
+"CUS0357","Kibanda cha Mwangi",8,46872.00,27601.20
+"CUS0010","Golden Acacia Hotel - Eldoret Town",11,97239.96,27555.31
+"CUS0270","Kibanda cha Njoroge",14,62604.00,27432.00
+"CUS0216","Kibanda cha Achieng",11,55662.00,27366.00
+"CUS0307","Duka la Kamau",14,52872.00,27102.00
+"CUS0035","Duka la Atieno",14,67692.00,27028.80
+"CUS0049","Duka la Mutua",12,46908.00,27006.00
+"CUS0080","Bahari Bites - Westlands",16,61236.00,26931.60
+"CUS0331","Nyama Choma Spot Nyamache - Nyamache",13,73992.00,26881.20
+"CUS0329","Mama Pima Restaurant - Ruiru",7,48444.00,26832.00
+"CUS0207","Kibanda cha Wanjiru",8,52854.00,26778.00
+"CUS0078","Ugali House - Othaya",18,81546.00,26724.00
+"CUS0375","Kibanda cha Kiprop",11,51090.00,26604.00
+"CUS0059","Duka la Chebet",10,47898.00,26525.40
+"CUS0157","Savannah Inn - Turbo",12,135659.28,26478.00
+"CUS0200","Kibanda cha Kamau",10,55086.00,26322.00
+"CUS0054","Mama Pima Restaurant - Likoni",17,76956.00,26244.00
+"CUS0001","Kibanda cha Wambua",15,59388.00,25819.80
+"CUS0226","Duka la Atieno",5,38676.00,25270.80
+"CUS0113","Duka la Otieno",5,38748.00,25254.00
+"CUS0174","Komarock Express Supermarket Kisumu - Kisumu Town",4,90818.58,24734.64
+"CUS0488","Kibanda cha Mwangi",10,46416.00,24705.60
+"CUS0414","Bahari Bites - Kondele",13,74364.00,24234.00
+"CUS0099","Kibanda cha Rotich",7,47586.00,24124.80
+"CUS0380","Neema Supermarket - Naivasha",13,237263.70,24040.80
+"CUS0009","Duka la Kerubo",7,35202.00,23874.00
+"CUS0101","Nyama Choma Spot - Nyali",14,65142.00,23757.00
+"CUS0462","Duka la Njoroge",11,54612.00,23736.00
+"CUS0095","Pearl Coast Hotel - Ruiru",14,135459.30,23703.90
+"CUS0343","Kibanda cha Rotich",12,72558.00,23645.40
+"CUS0483","Bahari Bites Nyeri - Nyeri Town",13,68706.00,23370.00
+"CUS0379","Savannah Inn Likoni - Likoni",8,61218.30,23348.58
+"CUS0301","Kibanda cha Mutua",6,45210.00,23310.00
+"CUS0288","Chapati Corner Thika - Thika",8,51738.00,23195.40
+"CUS0243","Duka la Otieno",12,56466.00,22950.00
+"CUS0349","Kibanda cha Kerubo",10,49398.00,22806.00
+"CUS0386","Chapati Corner - Nyali",12,62466.00,21942.00
+"CUS0302","Kitchen Haven Burnt - Burnt Forest",17,64164.00,21846.00
+"CUS0098","Duka la Otieno",7,39036.00,21828.00
+"CUS0337","Duka la Rotich",12,50196.00,21744.00
+"CUS0013","Duka la Mwangi",12,45054.00,21480.00
+"CUS0376","Kibanda cha Odhiambo",7,32904.00,21378.00
+"CUS0038","Kibanda cha Kiprop",11,49110.00,21126.00
+"CUS0321","Kitchen Haven - Ahero",11,50508.00,21064.80
+"CUS0141","Kibanda cha Mutua",15,82452.00,20995.20
+"CUS0066","Kibanda cha Wanjiru",10,50202.00,20850.00
+"CUS0268","Jiko Eats - Thika",11,53358.00,20649.60
+"CUS0446","Kibanda cha Chebet",10,49044.00,20616.00
+"CUS0212","Lakeview Lodge - Kipkelion",13,99124.86,20583.24
+"CUS0075","Ugali House Kericho - Kericho Town",9,41652.00,20570.40
+"CUS0134","Duka la Wambua",12,43938.00,20564.40
+"CUS0314","Kibanda cha Kiprop",18,78000.00,20202.00
+"CUS0372","Chapati Corner - Embakasi",17,81906.00,20091.00
+"CUS0273","Kitchen Haven - Likoni",12,53940.00,19872.00
+"CUS0149","Rift Valley Lodge Machakos - Machakos Town",9,100651.20,19603.98
+"CUS0278","Bahari Bites - Embakasi",12,61926.00,19500.00
+"CUS0181","Duka la Rotich",13,48090.00,19410.00
+"CUS0305","Pearl Coast Hotel - Nyamache",12,100835.52,19336.14
+"CUS0227","Duka la Kerubo",18,72174.00,19213.20
+"CUS0327","Kitchen Haven - Burnt Forest",11,46884.00,19164.00
+"CUS0012","Kibanda cha Mutua",12,53874.00,19146.00
+"CUS0225","Sizzle Grill - Burnt Forest",12,68448.00,19116.00
+"CUS0033","Duka la Njoroge",5,47796.00,19086.00
+"CUS0295","Duka la Maina",10,38496.00,19080.00
+"CUS0284","Rift Valley Lodge Westlands - Westlands",6,45350.34,18897.00
+"CUS0358","Duka la Kerubo",6,46098.00,18702.00
+"CUS0096","Duka la Atieno",13,61374.00,18446.40
+"CUS0206","Sizzle Grill - Kisii Town",12,46374.00,18420.00
+"CUS0312","Nyama Choma Spot Turbo - Turbo",12,55644.00,18131.40
+"CUS0332","Kibanda cha Kiprop",8,35196.00,17916.00
+"CUS0125","Duka la Chebet",4,25506.00,17820.00
+"CUS0433","Pearl Coast Hotel - Burnt Forest",7,67389.60,17654.04
+"CUS0410","Kibanda cha Atieno",7,40692.00,17466.00
+"CUS0445","Kibanda cha Wanjiru",12,43278.00,17462.40
+"CUS0003","Duka la Kamau",8,38568.00,17316.00
+"CUS0474","Highlands Hotel Kisumu - Kisumu Town",9,89233.44,17263.23
+"CUS0235","Golden Acacia Hotel - Kiambu Town",4,40312.80,17166.60
+"CUS0392","Bahari Bites - Naivasha",15,62430.00,17124.00
+"CUS0208","Kibanda cha Kiprop",13,52890.00,16890.00
+"CUS0111","Rift Valley Lodge - Litein",11,55426.62,16830.70
+"CUS0071","Duka la Mutua",12,59850.00,16829.40
+"CUS0366","Ugali House Othaya - Othaya",11,52326.00,16698.00
+"CUS0189","Kibanda cha Njoroge",7,29550.00,16520.40
+"CUS0428","Savannah Inn Kericho - Kericho Town",14,114461.64,16291.20
+"CUS0421","Kibanda cha Maina",12,35982.00,16128.00
+"CUS0260","Kibanda cha Rotich",9,38160.00,15960.00
+"CUS0261","Duka la Wambua",11,44922.00,15890.40
+"CUS0368","Sizzle Grill - Kibera",14,70164.00,15870.00
+"CUS0032","Duka la Wambua",11,51354.00,15720.00
+"CUS0398","Duka la Atieno",5,30312.00,15704.40
+"CUS0121","Kibanda cha Atieno",14,47634.00,15642.00
+"CUS0021","Kibanda cha Kamau",6,18996.00,15522.00
+"CUS0469","Kibanda cha Otieno",13,51090.00,15192.00
+"CUS0229","Kibanda cha Kerubo",9,28932.00,15108.00
+"CUS0486","Sizzle Grill - Nakuru Town",7,32520.00,15017.40
+"CUS0498","Savannah Inn Burnt - Burnt Forest",6,53919.72,14990.16
+"CUS0457","Kibanda cha Otieno",10,54336.00,14904.00
+"CUS0280","Kibanda cha Wanjiru",12,47748.00,14784.00
+"CUS0384","Kibanda cha Otieno",13,49866.00,14765.40
+"CUS0374","Kibanda cha Kerubo",7,33018.00,14636.40
+"CUS0127","Chapati Corner Nakuru - Nakuru Town",14,39258.00,14486.40
+"CUS0257","Duka la Otieno",6,29268.00,14448.00
+"CUS0201","Kibanda cha Kiprop",11,36522.00,14438.40
+"CUS0135","Duka la Mutua",7,28722.00,14364.00
+"CUS0403","Duka la Njoroge",6,26484.00,14208.00
+"CUS0385","Duka la Mwangi",12,45582.00,14126.40
+"CUS0479","Kibanda cha Otieno",6,37260.00,14020.80
+"CUS0401","Duka la Achieng",6,28926.00,13974.00
+"CUS0254","Duka la Kerubo",6,22548.00,13890.00
+"CUS0466","Kibanda cha Odhiambo",5,28326.00,13680.00
+"CUS0419","Kibanda cha Wanjiru",9,32274.00,13668.00
+"CUS0308","Duka la Mutua",7,30378.00,13662.00
+"CUS0119","Nyama Choma Spot Kipkelion - Kipkelion",15,46326.00,13648.80
+"CUS0342","Duka la Wanjiru",10,38970.00,13572.00
+"CUS0055","Kibanda cha Wanjiru",7,30264.00,13527.00
+"CUS0437","Duka la Kamau",9,48510.00,13500.00
+"CUS0024","Kibanda cha Chebet",12,53898.00,13380.00
+"CUS0222","Kitchen Haven - Thika",10,35298.00,13346.40
+"CUS0460","Pearl Coast Hotel Ahero - Ahero",10,75832.92,13228.32
+"CUS0339","Golden Acacia Hotel - Westlands",12,99403.20,13212.60
+"CUS0447","Savannah Inn Molo - Molo",10,91220.04,13143.46
+"CUS0155","Kibanda cha Chebet",12,49206.00,13128.00
+"CUS0045","Chapati Corner - Machakos Town",16,67344.00,13104.00
+"CUS0011","Kibanda cha Mutua",17,69060.00,13089.60
+"CUS0356","Duka la Chebet",13,48672.00,13044.00
+"CUS0482","Sizzle Grill Litein - Litein",12,56928.00,13026.00
+"CUS0002","Mama Pima Restaurant - Likoni",15,60642.00,13026.00
+"CUS0139","Kibanda cha Wambua",7,38958.00,12942.00
+"CUS0161","Kibanda cha Odhiambo",13,48684.00,12636.00
+"CUS0353","Ugali House Kericho - Kericho Town",5,27264.00,12609.60
+"CUS0255","Kibanda cha Njoroge",7,36492.00,12540.00
+"CUS0199","Mama Pima Restaurant Karatina - Karatina",13,54486.00,12525.60
+"CUS0365","Duka la Odhiambo",7,20364.00,12516.00
+"CUS0233","Duka la Otieno",4,31806.00,12424.80
+"CUS0172","Jiko Eats - Eldoret Town",7,29322.00,12366.00
+"CUS0016","Kibanda cha Maina",7,26316.00,12216.00
+"CUS0040","Kibanda cha Otieno",12,27168.00,12192.00
+"CUS0274","Duka la Maina",10,39006.00,12192.00
+"CUS0370","Kibanda cha Maina",10,32478.00,12150.00
+"CUS0163","Kibanda cha Kerubo",6,30132.00,12012.00
+"CUS0481","Duka la Otieno",15,40254.00,11838.00
+"CUS0420","Duka la Atieno",12,37992.00,11700.00
+"CUS0211","Kibanda cha Chebet",8,27042.00,11700.00
+"CUS0162","Kibanda cha Kerubo",11,33540.00,11652.00
+"CUS0276","Duka la Kiprop",12,39126.00,11556.00
+"CUS0300","Duka la Kerubo",5,26202.00,11370.00
+"CUS0265","Duka la Mwangi",3,22854.00,11364.00
+"CUS0411","Kibanda cha Otieno",7,23784.00,11328.00
+"CUS0081","Duka la Otieno",13,41760.00,11208.00
+"CUS0282","Duka la Mutua",5,26700.00,11118.00
+"CUS0184","Kitchen Haven - Embakasi",9,33414.00,11077.80
+"CUS0271","Duka la Kamau",9,43482.00,11028.00
+"CUS0456","Duka la Odhiambo",8,42504.00,10986.00
+"CUS0058","Savannah Inn - Nyeri Town",11,95198.64,10730.04
+"CUS0480","Kibanda cha Wambua",9,32706.00,10722.00
+"CUS0396","Duka la Wambua",6,19542.00,10692.00
+"CUS0152","Duka la Rotich",14,56322.00,10676.40
+"CUS0074","Kibanda cha Kamau",3,24636.00,10602.00
+"CUS0084","Kibanda cha Odhiambo",17,62898.00,10548.00
+"CUS0167","Sizzle Grill Ahero - Ahero",4,23352.00,10416.00
+"CUS0463","Kibanda cha Achieng",12,41106.00,10338.00
+"CUS0432","Duka la Kiprop",9,23682.00,10314.00
+"CUS0296","Duka la Maina",11,41640.00,10284.00
+"CUS0362","Kibanda cha Kerubo",8,30330.00,10284.00
+"CUS0418","Duka la Kamau",16,41796.00,10251.60
+"CUS0153","Kibanda cha Kamau",6,30462.00,10116.00
+"CUS0191","Kibanda cha Mwangi",10,37134.00,10098.00
+"CUS0253","Duka la Atieno",8,37572.00,10038.00
+"CUS0205","Kibanda cha Odhiambo",10,38202.00,9968.40
+"CUS0417","Kibanda cha Kerubo",7,31872.00,9858.00
+"CUS0092","Sizzle Grill - Embakasi",8,32256.00,9822.00
+"CUS0192","Pearl Coast Hotel Kisumu - Kisumu Town",12,102525.18,9749.52
+"CUS0154","Chapati Corner - Litein",9,38592.00,9697.20
+"CUS0256","Duka la Njoroge",8,38172.00,9660.00
+"CUS0151","Kibanda cha Odhiambo",4,28308.00,9660.00
+"CUS0347","Duka la Achieng",9,30432.00,9612.00
+"CUS0175","Chapati Corner Kiambu - Kiambu Town",13,52452.00,9590.40
+"CUS0326","Kitchen Haven - Ahero",7,28332.00,9484.80
+"CUS0395","Savannah Mart Nyali - Nyali",15,222458.82,9450.00
+"CUS0244","Kibanda cha Achieng",4,16866.00,9420.00
+"CUS0018","Kibanda cha Kiprop",11,39900.00,9330.00
+"CUS0136","Kibanda cha Achieng",8,31644.00,9180.00
+"CUS0219","Duka la Mutua",7,28404.00,9108.00
+"CUS0085","Kibanda cha Rotich",11,37938.00,9018.00
+"CUS0026","Mama Pima Restaurant - Molo",8,27828.00,8985.60
+"CUS0107","Kibanda cha Mutua",6,23472.00,8964.00
+"CUS0014","Duka la Rotich",7,37134.00,8937.00
+"CUS0294","Duka la Njoroge",12,35628.00,8875.20
+"CUS0126","Kibanda cha Wanjiru",4,19998.00,8760.00
+"CUS0472","Duka la Achieng",5,19830.00,8436.00
+"CUS0145","Kibanda cha Kamau",10,35154.00,8349.00
+"CUS0217","Duka la Otieno",9,24720.00,8234.40
+"CUS0213","Kibanda cha Wanjiru",9,26502.00,8214.00
+"CUS0495","Duka la Kiprop",13,47490.00,8070.00
+"CUS0306","Kibanda cha Wambua",17,49662.00,8064.00
+"CUS0317","Kibanda cha Maina",12,50580.00,7947.00
+"CUS0388","Duka la Otieno",9,31332.00,7806.00
+"CUS0279","Duka la Kamau",7,33294.00,7788.00
+"CUS0223","Mama Pima Restaurant - Karatina",7,29538.00,7708.80
+"CUS0118","Chapati Corner Westlands - Westlands",5,18756.00,7707.60
+"CUS0008","Kibanda cha Kamau",4,16224.00,7692.00
+"CUS0185","Kibanda cha Atieno",5,13230.00,7578.00
+"CUS0359","Duka la Kiprop",6,21852.00,7566.00
+"CUS0389","Kibanda cha Chebet",5,12732.00,7488.00
+"CUS0383","Kitchen Haven - Naivasha",9,42570.00,7423.20
+"CUS0461","Kibanda cha Otieno",4,19518.00,7320.00
+"CUS0186","Duka la Wambua",12,40446.00,7296.00
+"CUS0143","Duka la Rotich",2,7674.00,7170.00
+"CUS0397","Kibanda cha Maina",10,47358.00,7068.00
+"CUS0310","Duka la Kerubo",7,15954.00,7066.80
+"CUS0464","Kibanda cha Njoroge",11,51522.00,7032.00
+"CUS0409","Duka la Kamau",6,24168.00,7008.00
+"CUS0292","Mwangi Kiosk 292",12,11296.00,6884.00
+"CUS0323","Kibanda cha Njoroge",6,26970.00,6636.00
+"CUS0286","Kibanda cha Kiprop",10,29010.00,6432.00
+"CUS0228","Duka la Mwangi",9,30894.00,6388.80
+"CUS0277","Duka la Chebet",9,36528.00,6382.80
+"CUS0309","Duka la Otieno",12,41634.00,6324.00
+"CUS0103","Duka la Wanjiru",12,40638.00,6192.00
+"CUS0351","Kibanda cha Achieng",8,25728.00,6055.20
+"CUS0354","Kibanda cha Njoroge",6,28164.00,5832.00
+"CUS0304","Duka la Kerubo",6,19044.00,5772.00
+"CUS0313","Kibanda cha Atieno",12,21192.00,5772.00
+"CUS0023","Duka la Rotich",8,21822.00,5766.00
+"CUS0425","Kibanda cha Chebet",6,18942.00,5760.00
+"CUS0325","Lakeview Lodge Athi - Athi River",6,43621.80,5743.08
+"CUS0311","Duka la Njoroge",9,32832.00,5665.20
+"CUS0090","Kibanda cha Maina",10,21696.00,5577.00
+"CUS0269","Duka la Kerubo",8,31752.00,5538.00
+"CUS0224","Duka la Wambua",7,19914.00,5520.00
+"CUS0182","Chapati Corner - Nairobi CBD",8,23142.00,5496.00
+"CUS0369","Duka la Kerubo",10,40710.00,5426.40
+"CUS0407","Chapati Corner - Kibera",13,40170.00,5400.00
+"CUS0102","Kibanda cha Chebet",5,23916.00,5394.00
+"CUS0194","Duka la Wambua",5,18660.00,5382.00
+"CUS0431","Duka la Odhiambo",2,9516.00,5374.80
+"CUS0298","Kibanda cha Mwangi",8,29136.00,5328.00
+"CUS0088","Kibanda cha Kerubo",9,34050.00,5256.00
+"CUS0281","Jiko Eats Mlolongo - Mlolongo",5,14922.00,5220.00
+"CUS0137","Kibanda cha Kiprop",7,18168.00,5160.00
+"CUS0190","Kibanda cha Chebet",7,27366.00,5160.00
+"CUS0249","Duka la Otieno",6,16476.00,5088.00
+"CUS0399","Sizzle Grill - Kisumu Town",9,33246.00,5076.00
+"CUS0430","Kibanda cha Mutua",13,37986.00,5040.00
+"CUS0062","Kibanda cha Kiprop",10,25482.00,4954.20
+"CUS0061","Kerubo Kiosk 061",6,7554.00,4938.00
+"CUS0500","Duka la Achieng",11,38352.00,4932.00
+"CUS0029","Bahari Bites Machakos - Machakos Town",8,20142.00,4920.00
+"CUS0287","Duka la Chebet",5,11196.00,4740.00
+"CUS0138","Kibanda cha Wambua",4,13878.00,4698.00
+"CUS0348","Maina Kiosk 348",7,11760.00,4692.00
+"CUS0044","Sizzle Grill - Suneka",6,17004.00,4662.00
+"CUS0156","Kibanda cha Wambua",9,39516.00,4651.20
+"CUS0076","Duka la Kerubo",4,11892.00,4626.00
+"CUS0264","Duka la Achieng",7,15420.00,4560.00
+"CUS0197","Duka la Rotich",7,13242.00,4500.00
+"CUS0050","Atieno Kiosk 050",5,9474.00,4452.00
+"CUS0072","Mutua Kiosk 072",5,7150.00,4428.00
+"CUS0193","Kibanda cha Kamau",3,11244.00,4362.00
+"CUS0133","Duka la Achieng",7,23376.00,4338.00
+"CUS0259","Kibanda cha Wanjiru",7,25116.00,4320.00
+"CUS0465","Wanjiru Kiosk 465",5,8730.00,4312.80
+"CUS0252","Duka la Njoroge",8,30324.00,4310.40
+"CUS0196","Kitchen Haven - Kipkelion",12,56952.00,4245.00
+"CUS0042","Duka la Odhiambo",10,25866.00,4154.40
+"CUS0429","Duka la Otieno",7,21750.00,4128.00
+"CUS0289","Duka la Kamau",6,18234.00,4008.00
+"CUS0363","Duka la Kamau",3,8100.00,3990.00
+"CUS0082","Duka la Odhiambo",2,7104.00,3840.00
+"CUS0020","Duka la Mutua",2,11958.00,3792.00
+"CUS0285","Duka la Achieng",9,25920.00,3620.40
+"CUS0272","Odhiambo Kiosk 272",9,14340.00,3600.00
+"CUS0120","Wambua Kiosk 120",7,11754.00,3583.20
+"CUS0408","Wambua Kiosk 408",7,9786.00,3576.00
+"CUS0387","Kibanda cha Rotich",10,33876.00,3534.00
+"CUS0245","Kibanda cha Atieno",11,33924.00,3477.00
+"CUS0158","Duka la Kerubo",12,52554.00,3408.00
+"CUS0266","Kerubo Kiosk 266",9,8340.00,3331.20
+"CUS0083","Chebet Kiosk 083",5,7080.00,3306.00
+"CUS0330","Kibanda cha Wambua",9,18708.00,3291.60
+"CUS0333","Otieno Kiosk 333",6,8958.00,3184.80
+"CUS0173","Sizzle Grill Ahero - Ahero",5,19524.00,3168.00
+"CUS0017","Wanjiru Kiosk 017",5,5872.00,3138.40
+"CUS0322","Kibanda cha Wanjiru",9,30168.00,3048.00
+"CUS0073","Kibanda cha Kamau",4,8628.00,3012.00
+"CUS0378","Achieng Kiosk 378",8,7076.00,2994.00
+"CUS0262","Duka la Kamau",6,26382.00,2959.20
+"CUS0028","Kibanda cha Kerubo",6,20952.00,2856.00
+"CUS0238","Otieno Kiosk 238",6,9278.00,2829.00
+"CUS0150","Kamau Kiosk 150",5,7068.00,2812.80
+"CUS0239","Kibanda cha Chebet",5,13194.00,2808.00
+"CUS0394","Kibanda cha Maina",8,33834.00,2706.00
+"CUS0057","Achieng Kiosk 057",12,11768.00,2691.60
+"CUS0070","Duka la Kerubo",5,10374.00,2646.00
+"CUS0453","Wanjiru Kiosk 453",5,5696.00,2640.00
+"CUS0089","Rotich Kiosk 089",7,8720.00,2588.00
+"CUS0093","Rotich Kiosk 093",6,8208.00,2546.40
+"CUS0346","Nyama Choma Spot Mombasa - Mombasa Island",10,32358.00,2430.00
+"CUS0427","Kibanda cha Mutua",5,9942.00,2400.00
+"CUS0215","Chebet Kiosk 215",3,2400.00,2400.00
+"CUS0183","Duka la Kerubo",7,26490.00,2376.00
+"CUS0177","Duka la Njoroge",11,34176.00,2359.20
+"CUS0382","Chebet Kiosk 382",5,2910.00,2334.00
+"CUS0214","Duka la Otieno",4,12960.00,2275.20
+"CUS0046","Atieno Kiosk 046",6,4302.00,2247.60
+"CUS0142","Duka la Otieno",5,22980.00,2232.00
+"CUS0043","Duka la Chebet",8,24120.00,2150.40
+"CUS0117","Duka la Mwangi",4,9450.00,2088.00
+"CUS0087","Maina Kiosk 087",5,4836.00,2071.20
+"CUS0470","Duka la Wambua",9,28812.00,2060.40
+"CUS0393","Duka la Kiprop",7,19986.00,2059.20
+"CUS0004","Wambua Kiosk 004",5,4638.00,2053.60
+"CUS0069","Odhiambo Kiosk 069",5,4556.00,2023.20
+"CUS0106","Kibanda cha Wanjiru",4,11298.00,1986.00
+"CUS0187","Duka la Odhiambo",11,21996.00,1980.00
+"CUS0499","Maina Kiosk 499",5,4470.00,1956.00
+"CUS0458","Lakeview Lodge Nakuru - Nakuru Town",5,37010.04,1938.05
+"CUS0007","Achieng Kiosk 007",1,1880.00,1880.00
+"CUS0473","Bahari Bites Machakos - Machakos Town",10,38508.00,1872.00
+"CUS0250","Njoroge Kiosk 250",6,2898.00,1848.00
+"CUS0232","Kibanda cha Wanjiru",5,16182.00,1818.00
+"CUS0360","Rotich Kiosk 360",5,7356.00,1770.00
+"CUS0438","Kamau Kiosk 438",4,5598.00,1758.00
+"CUS0336","Duka la Atieno",4,10092.00,1728.00
+"CUS0104","Duka la Atieno",7,22098.00,1704.00
+"CUS0434","Duka la Odhiambo",10,30408.00,1659.00
+"CUS0230","Maina Kiosk 230",5,6354.00,1620.00
+"CUS0236","Chebet Kiosk 236",7,7472.00,1612.00
+"CUS0180","Duka la Wanjiru",4,8832.00,1536.00
+"CUS0402","Kibanda cha Njoroge",6,23568.00,1320.00
+"CUS0148","Mutua Kiosk 148",5,2670.00,1266.00
+"CUS0371","Otieno Kiosk 371",4,2004.00,1212.00
+"CUS0231","Rotich Kiosk 231",6,7248.00,1196.00
+"CUS0068","Wambua Kiosk 068",7,5158.00,1101.60
+"CUS0067","Mwangi Kiosk 067",5,5808.00,1080.00
+"CUS0060","Odhiambo Kiosk 060",8,6916.00,790.00
+"CUS0275","Achieng Kiosk 275",2,2100.00,780.00
+"CUS0251","Duka la Mutua",2,7098.00,777.60
+"CUS0341","Kiprop Kiosk 341",5,7294.00,770.40
+"CUS0220","Atieno Kiosk 220",5,5604.00,768.00
+"CUS0209","Kibanda cha Wambua",5,20436.00,763.20
+"CUS0450","Chebet Kiosk 450",6,3502.00,720.00
+"CUS0079","Otieno Kiosk 079",2,1416.00,696.00
+"CUS0350","Duka la Kerubo",12,36894.00,691.20
+"CUS0263","Duka la Njoroge",5,18138.00,672.00
+"CUS0476","Maina Kiosk 476",5,3976.00,660.00
+"CUS0248","Kiprop Kiosk 248",4,1948.00,660.00
+"CUS0405","Mutua Kiosk 405",5,4204.00,612.40
+"CUS0140","Duka la Kiprop",3,6300.00,556.20
+"CUS0027","Kamau Kiosk 027",3,2796.00,540.00
+"CUS0444","Duka la Otieno",9,23256.00,450.00
+"CUS0034","Mutua Kiosk 034",5,2524.00,448.00
+"CUS0077","Kerubo Kiosk 077",3,2222.00,444.60
+"CUS0052","Mutua Kiosk 052",2,1116.00,372.00
+"CUS0094","Rotich Kiosk 094",5,2496.00,304.00
+"CUS0258","Chebet Kiosk 258",5,4504.00,300.00
+"CUS0115","Kibanda cha Rotich",6,11796.00,300.00
+"CUS0291","Atieno Kiosk 291",2,1638.00,228.00
+"CUS0477","Njoroge Kiosk 477",3,1666.00,227.20
+"CUS0491","Mutua Kiosk 491",6,6508.00,190.00
+"CUS0442","Achieng Kiosk 442",6,5970.00,184.00
+"CUS0345","Odhiambo Kiosk 345",2,1268.00,58.00
+"CUS0178","Maina Kiosk 178",2,468.00,0.00
+"CUS0179","Duka la Odhiambo",6,18816.00,0.00
+"CUS0204","Duka la Wanjiru",7,19308.00,0.00
+"CUS0484","Duka la Odhiambo",2,9156.00,0.00
+"CUS0485","Wambua Kiosk 485",2,1230.00,0.00
+"CUS0451","Wambua Kiosk 451",7,6666.00,0.00
+"CUS0116","Mwangi Kiosk 116",1,516.00,0.00
+"CUS0124","Kibanda cha Kamau",8,21474.00,0.00
+"CUS0489","Makena Wholesale Ltd",2,73057.08,0.00
+"CUS0132","Kibanda cha Mwangi",4,13548.00,0.00
+"CUS0454","Achieng Kiosk 454",2,2004.00,0.00
+"CUS0105","Wanjiru Kiosk 105",5,1988.00,0.00
+"CUS0005","Kibanda cha Mwangi",1,3870.00,0.00
+"CUS0290","Kerubo Kiosk 290",3,3684.00,0.00
+"CUS0086","Atieno Kiosk 086",2,3126.00,0.00
+"CUS0335","Wanjiru Kiosk 335",3,1620.00,0.00
+"CUS0037","Jiko Eats Kipkelion - Kipkelion",7,34416.00,0.00
+"CUS0053","Duka la Njoroge",5,13794.00,0.00
+"CUS0025","Kibanda cha Maina",6,19332.00,0.00
+"CUS0283","Wambua Kiosk 283",2,1170.00,0.00

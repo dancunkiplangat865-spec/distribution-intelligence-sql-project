@@ -1,0 +1,45 @@
+
+-- =====================================================
+-- PROJECT: Distribution Intelligence & Loss Prevention
+-- FILE: 03_revenue_analysis.sql
+-- PURPOSE: Analyse sales and revenue performance
+-- DATABASE: distribution_intelligence
+-- =====================================================
+
+-- BUSINESS QUESTION 1:
+-- What is the overall revenue performance?
+
+SELECT
+    COUNT(*) AS total_orders,
+    SUM(total_amount) AS gross_sales,
+    SUM(discount_amount) AS total_discounts,
+    SUM(net_amount) AS net_revenue,
+    ROUND(AVG(net_amount), 2) AS average_order_value
+FROM orders;
+
+
+-- BUSINESS QUESTION 2:
+-- How does revenue change from month to month?
+
+SELECT
+    DATE_TRUNC('month', order_date)::DATE AS sales_month,
+    COUNT(*) AS total_orders,
+    SUM(net_amount) AS monthly_revenue
+FROM orders
+GROUP BY DATE_TRUNC('month', order_date)
+ORDER BY sales_month;
+
+
+-- BUSINESS QUESTION 3:
+-- How does revenue differ by order status?
+
+SELECT
+    order_status,
+    COUNT(*) AS total_orders,
+    SUM(net_amount) AS total_revenue
+FROM orders
+GROUP BY order_status
+ORDER BY total_revenue DESC;
+
+
+-- END OF REVENUE ANALYSIS

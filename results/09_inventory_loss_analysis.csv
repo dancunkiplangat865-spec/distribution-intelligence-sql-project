@@ -1,0 +1,31 @@
+"product_id","product_name","reorder_level","estimated_stock"
+"PRD015","Mango Juice 300ml",220,-135
+"PRD013","Spring Water 500ml",450,-124
+"PRD018","Orange Juice 1L",150,-120
+"PRD010","Mineral Water 500ml",500,-94
+"PRD011","Mineral Water 1.5L",400,-92
+"PRD007","Ginger Ale 330ml Can",180,-89
+"PRD004","Lemon Lime 500ml PET",200,-87
+"PRD028","Sparkling Apple 330ml",110,-77
+"PRD017","Passion Juice 500ml",180,-72
+"PRD016","Mango Juice 1L",160,-70
+"PRD002","Cola 1L PET",200,-69
+"PRD006","Orange Soda 1L PET",160,-66
+"PRD009","Soda Water 500ml PET",100,-62
+"PRD030","Hibiscus Cooler 500ml",90,-56
+"PRD022","Iced Tea Lemon 500ml",170,-55
+"PRD019","Pineapple Juice 1L",140,-49
+"PRD027","Malt Drink 330ml Can",120,-47
+"PRD005","Orange Soda 500ml PET",200,-46
+"PRD021","Energy Drink 500ml PET",160,-35
+"PRD023","Iced Tea Peach 500ml",150,-29
+"PRD026","Coconut Water 330ml",100,-27
+"PRD020","Energy Drink 250ml Can",200,-25
+"PRD001","Cola 500ml PET",240,-16
+"PRD025","Flavoured Milk Vanilla 300ml",110,-15
+"PRD014","Spring Water 1.5L",350,-11
+"PRD024","Flavoured Milk Chocolate 300ml",130,-7
+"PRD029","Cola Zero 500ml PET",150,0
+"PRD012","Mineral Water 5L",150,0
+"PRD008","Tonic Water 330ml Can",120,0
+"PRD003","Cola 2L PET",150,0
